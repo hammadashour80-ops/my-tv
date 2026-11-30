@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:09:27+00:00",
+ "updated": "2026-11-30T23:22:06+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -34,7 +34,7 @@
    "time": "2026-11-22T17:00:00+00:00"
   },
   "table": {
-   "updated": "2026-11-30T17:13:55+00:00",
+   "updated": "2026-11-30T23:22:06+00:00",
    "league": "Italian Serie A",
    "season": "2026-2027",
    "size": 20,
@@ -79,6 +79,19 @@
      "rank": 3
     },
     {
+     "id": "133667",
+     "name": "AC Milan",
+     "played": 13,
+     "won": 9,
+     "drawn": 3,
+     "lost": 1,
+     "gf": 29,
+     "ga": 14,
+     "points": 30,
+     "gd": 15,
+     "rank": 4
+    },
+    {
      "id": "134243",
      "name": "Como",
      "played": 13,
@@ -89,19 +102,6 @@
      "ga": 10,
      "points": 29,
      "gd": 13,
-     "rank": 4
-    },
-    {
-     "id": "133667",
-     "name": "AC Milan",
-     "played": 12,
-     "won": 8,
-     "drawn": 3,
-     "lost": 1,
-     "gf": 28,
-     "ga": 14,
-     "points": 27,
-     "gd": 14,
      "rank": 5
     },
     {
@@ -157,6 +157,19 @@
      "rank": 9
     },
     {
+     "id": "134782",
+     "name": "Atalanta",
+     "played": 13,
+     "won": 5,
+     "drawn": 3,
+     "lost": 5,
+     "gf": 23,
+     "ga": 25,
+     "points": 18,
+     "gd": -2,
+     "rank": 10
+    },
+    {
      "id": "133675",
      "name": "Genoa",
      "played": 13,
@@ -167,32 +180,19 @@
      "ga": 20,
      "points": 16,
      "gd": -7,
-     "rank": 10
+     "rank": 11
     },
     {
      "id": "134783",
      "name": "Cagliari",
-     "played": 12,
+     "played": 13,
      "won": 5,
      "drawn": 1,
-     "lost": 6,
+     "lost": 7,
      "gf": 10,
-     "ga": 17,
+     "ga": 18,
      "points": 16,
-     "gd": -7,
-     "rank": 11
-    },
-    {
-     "id": "134782",
-     "name": "Atalanta",
-     "played": 12,
-     "won": 4,
-     "drawn": 3,
-     "lost": 5,
-     "gf": 21,
-     "ga": 24,
-     "points": 15,
-     "gd": -3,
+     "gd": -8,
      "rank": 12
     },
     {
@@ -224,14 +224,14 @@
     {
      "id": "133678",
      "name": "Lecce",
-     "played": 12,
+     "played": 13,
      "won": 3,
      "drawn": 1,
-     "lost": 8,
-     "gf": 12,
-     "ga": 25,
+     "lost": 9,
+     "gf": 13,
+     "ga": 27,
      "points": 10,
-     "gd": -13,
+     "gd": -14,
      "rank": 15
     },
     {
@@ -302,13 +302,13 @@
    ]
   },
   "standing": {
-   "rank": 5,
-   "points": 27,
-   "played": 12,
-   "won": 8,
+   "rank": 4,
+   "points": 30,
+   "played": 13,
+   "won": 9,
    "drawn": 3,
    "lost": 1,
-   "gd": 14
+   "gd": 15
   }
  },
  "prayers": {
