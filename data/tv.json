@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:24:16+00:00",
+ "updated": "2026-11-30T20:57:17+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,14 +8,14 @@
  },
  "news": [
   {
-   "title": "سيمنس الألمانية تفوز بصفقة لتزويد السعودية بمعدات لشبكة الكهرباء",
-   "link": "https://www.aljazeera.net/ebusiness/2026/11/30/%d8%b3%d9%8a%d9%85%d9%86%d8%b3-%d8%a7%d9%84%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d9%81%d9%88%d8%b2-%d8%a8%d8%b5%d9%81%d9%82%d8%a9-%d9%84%d8%aa%d8%b2%d9%88%d9%8a%d8%af?traffic_source=rss",
-   "time": "2026-11-30T15:55:45+00:00"
+   "title": "من \"الولاء\" إلى \"مركزية الأمن\".. إيران تتجه إلى إسقاط شرط \"الاجتهاد\" في وزير الاستخبارات",
+   "link": "https://www.aljazeera.net/politics/2026/11/30/%d9%85%d9%86-%d8%a7%d9%84%d9%88%d9%84%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d9%85%d8%b1%d9%83%d8%b2%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86?traffic_source=rss",
+   "time": "2026-11-30T17:33:52+00:00"
   },
   {
-   "title": "كيف سقطت هيبة سترة رئيس \"إنفيديا\" الجلدية في أزمة منتصف العمر؟",
-   "link": "https://www.aljazeera.net/lifestyle/2026/11/30/%d9%83%d9%8a%d9%81-%d8%b3%d9%82%d8%b7%d8%aa-%d9%87%d9%8a%d8%a8%d8%a9-%d8%b3%d8%aa%d8%b1%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7?traffic_source=rss",
-   "time": "2026-11-30T15:45:48+00:00"
+   "title": "\"ضميرنا واحد وموقفنا واحد\".. غلطة سراي يدعم فلسطين قبل ديربي بشكتاش",
+   "link": "https://www.aljazeera.net/sport/2026/11/30/%d8%b6%d9%85%d9%8a%d8%b1%d9%86%d8%a7-%d9%88%d8%a7%d8%ad%d8%af-%d9%88%d9%85%d9%88%d9%82%d9%81%d9%86%d8%a7-%d9%88%d8%a7%d8%ad%d8%af-%d8%ba%d9%84%d8%b7%d8%a9-%d8%b3%d8%b1%d8%a7%d9%8a?traffic_source=rss",
+   "time": "2026-11-30T17:31:54+00:00"
   }
  ],
  "team": {
@@ -26,8 +26,8 @@
    "away": "AC Milan",
    "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/wvsvxt1447534471.png",
    "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png",
-   "home_score": null,
-   "away_score": null,
+   "home_score": "0",
+   "away_score": "1",
    "league": "Italian Serie A",
    "venue": "Unipol Domus",
    "time": "2026-11-30T19:45:00+00:00"
