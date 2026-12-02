@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:20:57+00:00",
+ "updated": "2026-12-02T05:16:05+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,14 +8,14 @@
  },
  "news": [
   {
-   "title": "كيم في بكين.. حفاوة بالغة ودعم راسخ",
-   "link": "https://www.aljazeera.net/news/2026/12/2/%d8%a8%d9%8a%d9%83%d9%8a%d9%86-%d8%aa%d8%ad%d8%aa%d9%81%d9%8a-%d8%a8%d8%a3%d9%88%d9%84-%d8%b2%d9%8a%d8%a7%d8%b1%d8%a9-%d8%af%d9%88%d9%84%d8%a9-%d9%84%d9%83%d9%8a%d9%85-%d9%88%d8%b4%d9%8a?traffic_source=rss",
-   "time": "2026-12-01T22:38:41+00:00"
+   "title": "عاجل | جيش الاحتلال الإسرائيلي: بدأنا عملية ضد 6 بؤر استيطانية في الضفة",
+   "link": "https://www.aljazeera.net/news/2026/12/2/%d8%b9%d8%a7%d8%ac%d9%84-%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d8%a8%d8%af%d8%a3%d9%86%d8%a7?traffic_source=rss",
+   "time": "2026-12-02T02:01:37+00:00"
   },
   {
-   "title": "ما بعد سانشيز.. الاشتراكي الإسباني أمام اختبار البقاء وإعادة البناء",
-   "link": "https://www.aljazeera.net/politics/2026/12/2/%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d8%ae%d9%84%d8%a7%d9%81%d8%a9-%d9%88%d8%a7%d9%85%d8%aa%d8%ad%d8%a7%d9%86-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%b1%d8%b6%d8%a9-%d8%a7%d9%84%d8%ad%d8%b2%d8%a8?traffic_source=rss",
-   "time": "2026-12-01T21:57:06+00:00"
+   "title": "\"ماذا ولو\".. سميرة سعيد التي تولد كل صباح",
+   "link": "https://www.aljazeera.net/arts/2026/12/2/%d9%85%d8%a7%d8%b0%d8%a7-%d9%88%d9%84%d9%88-%d8%b3%d9%85%d9%8a%d8%b1%d8%a9-%d8%b3%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%aa%d9%8a-%d8%aa%d9%88%d9%84%d8%af-%d9%83%d9%84-%d8%b5%d8%a8%d8%a7%d8%ad?traffic_source=rss",
+   "time": "2026-12-02T01:50:00+00:00"
   }
  ],
  "team": {
@@ -46,7 +46,7 @@
    "time": "2026-11-22T17:00:00+00:00"
   },
   "table": {
-   "updated": "2026-12-01T22:03:23+00:00",
+   "updated": "2026-12-02T05:16:05+00:00",
    "league": "Italian Serie A",
    "season": "2026-2027",
    "size": 20,
