@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:11:09+00:00",
+ "updated": "2026-12-02T21:15:09+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,14 +8,14 @@
  },
  "news": [
   {
-   "title": "من إغلاق الحدود إلى التهديد بالحرب.. ماذا يجري بين روسيا وإستونيا؟",
-   "link": "https://www.aljazeera.net/politics/2026/12/2/%d9%85%d9%86-%d8%a5%d8%ba%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%aa%d9%87%d8%af%d9%8a%d8%af-%d8%a8%d8%a7%d9%84%d8%ad%d8%b1%d8%a8?traffic_source=rss",
-   "time": "2026-12-02T15:55:21+00:00"
+   "title": "\"نقاش الساعة\".. المواجهة بين واشنطن وطهران بعد 100 يوم على \"المنبوذ الاقتصادي\"",
+   "link": "https://www.aljazeera.net/video/niqash-alsaaea/2026/12/2/%d9%86%d9%82%d8%a7%d8%b4-%d8%a7%d9%84%d8%b3%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%a8%d9%8a%d9%86-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86?traffic_source=rss",
+   "time": "2026-12-02T17:44:52+00:00"
   },
   {
-   "title": "الدفاع الخليجي.. ماذا تضيف القيادة المتقدمة في الكويت؟",
-   "link": "https://www.aljazeera.net/video/making-sense/2026/12/2/%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d8%ac%d9%8a-%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b6%d9%8a%d9%81-%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d8%af%d8%a9?traffic_source=rss",
-   "time": "2026-12-02T15:47:46+00:00"
+   "title": "مستشهدا بإنفاق بكين القياسي.. ترمب يطلب من الكونغرس إقرار 1.5 تريليون دولار للجيش",
+   "link": "https://www.aljazeera.net/news/2026/12/2/%d9%85%d8%b3%d8%aa%d8%b4%d9%87%d8%af%d8%a7-%d8%a8%d8%a5%d9%86%d9%81%d8%a7%d9%82-%d8%a8%d9%83%d9%8a%d9%86-%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d8%b3%d9%8a-%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%b7%d9%84%d8%a8?traffic_source=rss",
+   "time": "2026-12-02T17:43:53+00:00"
   }
  ],
  "team": {
@@ -46,7 +46,7 @@
    "time": "2026-11-22T17:00:00+00:00"
   },
   "table": {
-   "updated": "2026-12-02T13:19:29+00:00",
+   "updated": "2026-12-02T21:15:09+00:00",
    "league": "Italian Serie A",
    "season": "2026-2027",
    "size": 20,
@@ -329,7 +329,7 @@
     "Fajr": "04:41",
     "Sunrise": "06:02",
     "Dhuhr": "11:23",
-    "Asr": "14:23",
+    "Asr": "14:24",
     "Maghrib": "16:43",
     "Isha": "18:13"
    },
