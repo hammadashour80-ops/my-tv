@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:58:36+00:00",
+ "updated": "2026-12-06T15:56:43+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,14 +8,14 @@
  },
  "news": [
   {
-   "title": "أدلة على وجود مخزون من المواد المشعة في باطن القمر",
-   "link": "https://www.aljazeera.net/science/2026/12/6/%d8%a3%d8%af%d9%84%d8%a9-%d8%b9%d9%84%d9%89-%d9%88%d8%ac%d9%88%d8%af-%d9%85%d8%ae%d8%b2%d9%88%d9%86-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d8%b4%d8%b9%d8%a9-%d9%81%d9%8a?traffic_source=rss",
-   "time": "2026-12-06T11:47:00+00:00"
+   "title": "بعد ظهوره الأول في الدوري الفرنسي.. الجزائري بلعزوق يجبر رين على توقيع عقد جديد",
+   "link": "https://www.aljazeera.net/sport/2026/12/6/%d8%a8%d9%84%d8%b9%d8%b2%d9%88%d9%82-%d8%b3%d8%aa%d8%a7%d8%af-%d8%b1%d9%8a%d9%86-%d8%b9%d9%82%d8%af-%d8%aa%d9%85%d8%af%d9%8a%d8%af?traffic_source=rss",
+   "time": "2026-12-06T12:30:00+00:00"
   },
   {
-   "title": "نائب يميني ألماني للجزيرة: بلادنا تغرق في التراجع ولن نوقف تصدير السلاح لإسرائيل",
-   "link": "https://www.aljazeera.net/politics/2026/12/6/%d9%86%d8%a7%d8%a6%d8%a8-%d9%8a%d9%85%d9%8a%d9%86%d9%8a-%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%a8%d9%84%d8%a7%d8%af%d9%86%d8%a7-%d8%aa%d8%ba%d8%b1%d9%82?traffic_source=rss",
-   "time": "2026-12-06T11:39:29+00:00"
+   "title": "بين \"الإرهاب اليهودي\" و\"إجراء البعوضة\".. غضب إسرائيلي على الصورة لا الجريمة",
+   "link": "https://www.aljazeera.net/video/the-observatory/2026/12/6/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%a5%d8%b1%d9%87%d8%a7%d8%a8-%d8%a7%d9%84%d9%8a%d9%87%d9%88%d8%af%d9%8a-%d9%88%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%a8%d8%b9%d9%88%d8%b6%d8%a9?traffic_source=rss",
+   "time": "2026-12-06T12:29:22+00:00"
   }
  ],
  "team": {
@@ -46,7 +46,7 @@
    "time": "2026-11-22T17:00:00+00:00"
   },
   "table": {
-   "updated": "2026-12-06T09:01:21+00:00",
+   "updated": "2026-12-06T15:56:43+00:00",
    "league": "Italian Serie A",
    "season": "2026-2027",
    "size": 20,
@@ -54,13 +54,13 @@
     {
      "id": "133668",
      "name": "Lazio",
-     "played": 13,
+     "played": 14,
      "won": 11,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 0,
-     "gf": 30,
-     "ga": 10,
-     "points": 35,
+     "gf": 32,
+     "ga": 12,
+     "points": 36,
      "gd": 20,
      "rank": 1
     },
@@ -171,26 +171,26 @@
     {
      "id": "134782",
      "name": "Atalanta",
-     "played": 13,
+     "played": 14,
      "won": 5,
-     "drawn": 3,
+     "drawn": 4,
      "lost": 5,
-     "gf": 23,
-     "ga": 25,
-     "points": 18,
+     "gf": 25,
+     "ga": 27,
+     "points": 19,
      "gd": -2,
      "rank": 10
     },
     {
      "id": "133675",
      "name": "Genoa",
-     "played": 13,
+     "played": 14,
      "won": 5,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 7,
-     "gf": 13,
-     "ga": 20,
-     "points": 16,
+     "gf": 15,
+     "ga": 22,
+     "points": 17,
      "gd": -7,
      "rank": 11
     },
@@ -210,13 +210,13 @@
     {
      "id": "133687",
      "name": "Torino",
-     "played": 13,
+     "played": 14,
      "won": 4,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 7,
-     "gf": 16,
-     "ga": 20,
-     "points": 14,
+     "gf": 18,
+     "ga": 22,
+     "points": 15,
      "gd": -4,
      "rank": 13
     },
