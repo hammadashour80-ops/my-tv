@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:13:31+00:00",
+ "updated": "2026-12-07T23:18:01+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,14 +8,14 @@
  },
  "news": [
   {
-   "title": "الجزائر في سباق الإليزيه.. تكتيك انتخابي أم مسعى لإنهاء القطيعة؟",
-   "link": "https://www.aljazeera.net/politics/2026/12/8/%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d9%81%d9%8a-%d8%b3%d8%a8%d8%a7%d9%82-%d8%a7%d9%84%d8%a5%d9%84%d9%8a%d8%b2%d9%8a%d9%87-%d8%aa%d9%83%d8%aa%d9%8a%d9%83?traffic_source=rss",
-   "time": "2026-12-07T19:05:39+00:00"
+   "title": "موعد مباراة الغرافة ضد النصر في دوري أبطال آسيا للنخبة والقنوات الناقلة والتشكيلتان",
+   "link": "https://www.aljazeera.net/sport/2026/12/8/%d9%85%d9%88%d8%b9%d8%af-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%a7%d9%84%d8%ba%d8%b1%d8%a7%d9%81%d8%a9-%d8%b6%d8%af-%d8%a7%d9%84%d9%86%d8%b5%d8%b1?traffic_source=rss",
+   "time": "2026-12-07T19:59:00+00:00"
   },
   {
-   "title": "وصفه بـ\"ملك الدموع\".. صحفي كتالوني لمورينيو: مشكلتك في برشلونة لا الحكام",
-   "link": "https://www.aljazeera.net/sport/2026/12/8/%d9%88%d8%b5%d9%81%d9%87-%d8%a8%d9%80%d9%85%d9%84%d9%83-%d8%a7%d9%84%d8%af%d9%85%d9%88%d8%b9-%d8%b5%d8%ad%d9%81%d9%8a-%d9%83%d8%aa%d8%a7%d9%84%d9%88%d9%86%d9%8a?traffic_source=rss",
-   "time": "2026-12-07T19:02:04+00:00"
+   "title": "يوتيوب تفصل بين الموسيقى البشرية والأغاني المولدة آليا في توزيع الأرباح",
+   "link": "https://www.aljazeera.net/tech/2026/12/8/%d9%8a%d9%88%d8%aa%d9%8a%d9%88%d8%a8-%d8%aa%d9%81%d8%b5%d9%84-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%8a%d9%82%d9%89-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1%d9%8a%d8%a9?traffic_source=rss",
+   "time": "2026-12-07T19:50:57+00:00"
   }
  ],
  "team": {
@@ -46,7 +46,7 @@
    "time": "2026-12-06T19:45:00+00:00"
   },
   "table": {
-   "updated": "2026-12-07T17:12:59+00:00",
+   "updated": "2026-12-07T23:18:01+00:00",
    "league": "Italian Serie A",
    "season": "2026-2027",
    "size": 20,
@@ -197,14 +197,14 @@
     {
      "id": "134783",
      "name": "Cagliari",
-     "played": 13,
+     "played": 14,
      "won": 5,
      "drawn": 1,
-     "lost": 7,
-     "gf": 10,
-     "ga": 18,
+     "lost": 8,
+     "gf": 11,
+     "ga": 21,
      "points": 16,
-     "gd": -8,
+     "gd": -10,
      "rank": 12
     },
     {
@@ -249,28 +249,41 @@
     {
      "id": "133674",
      "name": "Fiorentina",
-     "played": 13,
-     "won": 2,
+     "played": 14,
+     "won": 3,
      "drawn": 3,
      "lost": 8,
-     "gf": 17,
-     "ga": 29,
-     "points": 9,
-     "gd": -12,
+     "gf": 20,
+     "ga": 30,
+     "points": 12,
+     "gd": -10,
      "rank": 16
+    },
+    {
+     "id": "134234",
+     "name": "Venezia",
+     "played": 14,
+     "won": 3,
+     "drawn": 1,
+     "lost": 10,
+     "gf": 10,
+     "ga": 26,
+     "points": 10,
+     "gd": -16,
+     "rank": 17
     },
     {
      "id": "133701",
      "name": "Sassuolo",
-     "played": 13,
+     "played": 14,
      "won": 2,
      "drawn": 3,
-     "lost": 8,
-     "gf": 16,
-     "ga": 31,
+     "lost": 9,
+     "gf": 17,
+     "ga": 33,
      "points": 9,
-     "gd": -15,
-     "rank": 17
+     "gd": -16,
+     "rank": 18
     },
     {
      "id": "133679",
@@ -283,7 +296,7 @@
      "ga": 30,
      "points": 9,
      "gd": -16,
-     "rank": 18
+     "rank": 19
     },
     {
      "id": "135728",
@@ -296,19 +309,6 @@
      "ga": 26,
      "points": 8,
      "gd": -16,
-     "rank": 19
-    },
-    {
-     "id": "134234",
-     "name": "Venezia",
-     "played": 13,
-     "won": 2,
-     "drawn": 1,
-     "lost": 10,
-     "gf": 8,
-     "ga": 25,
-     "points": 7,
-     "gd": -17,
      "rank": 20
     }
    ]
