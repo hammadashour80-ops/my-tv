@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:10:01+00:00",
+ "updated": "2026-12-07T04:27:12+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,14 +8,14 @@
  },
  "news": [
   {
-   "title": "وصف بوتين بأنه \"أحد عمالقة السياسة\".. استياء أوروبي من \"انحياز\" كوشنر لروسيا",
-   "link": "https://www.aljazeera.net/news/2026/12/7/%d9%88%d8%b5%d9%81-%d8%a8%d9%88%d8%aa%d9%8a%d9%86-%d8%a8%d8%a3%d9%86%d9%87-%d8%a3%d8%ad%d8%af-%d8%b9%d9%85%d8%a7%d9%84%d9%82%d8%a9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9?traffic_source=rss",
-   "time": "2026-12-06T23:42:37+00:00"
+   "title": "مبيعات السلاح تسجل مستوى قياسيا والشركات الأمريكية تتصدر",
+   "link": "https://www.aljazeera.net/news/2026/12/7/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d8%ad-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a7-%d8%aa%d8%b3%d8%ac%d9%84-%d9%85%d8%b3%d8%aa%d9%88%d9%89?traffic_source=rss",
+   "time": "2026-12-07T00:22:58+00:00"
   },
   {
-   "title": "قصة البرتغالي فولغا.. لص محترف أم جاسوس يعمل لصالح الكرملين؟",
-   "link": "https://www.aljazeera.net/politics/2026/12/7/%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d8%aa%d8%ba%d8%a7%d9%84%d9%8a-%d9%81%d9%88%d9%84%d8%ba%d8%a7-%d9%84%d8%b5-%d9%85%d8%ad%d8%aa%d8%b1%d9%81-%d8%a3%d9%85-%d8%ac%d8%a7%d8%b3%d9%88%d8%b3?traffic_source=rss",
-   "time": "2026-12-06T22:21:17+00:00"
+   "title": "إليك أفضل الكتب لعام 2026.. أبرز اختيارات مجلة فورين أفيرز",
+   "link": "https://www.aljazeera.net/news/2026/12/7/%d8%a3%d9%81%d8%b6%d9%84-%d8%a7%d9%84%d9%83%d8%aa%d8%a8-%d9%84%d8%b9%d8%a7%d9%85-2026-%d8%a3%d8%a8%d8%b1%d8%b2-%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d8%ac%d8%b9%d9%8a?traffic_source=rss",
+   "time": "2026-12-07T00:01:39+00:00"
   }
  ],
  "team": {
@@ -46,7 +46,7 @@
    "time": "2026-12-06T19:45:00+00:00"
   },
   "table": {
-   "updated": "2026-12-06T21:57:14+00:00",
+   "updated": "2026-12-07T04:27:12+00:00",
    "league": "Italian Serie A",
    "season": "2026-2027",
    "size": 20,
