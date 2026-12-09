@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:27:25+00:00",
+ "updated": "2026-12-09T05:46:44+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,14 +8,14 @@
  },
  "news": [
   {
-   "title": "تواضع بافيت وغرور هوانغ.. أفضل وأسوأ ما في الرأسمالية الأمريكية",
-   "link": "https://www.aljazeera.net/politics/2026/12/9/%d8%aa%d9%88%d8%a7%d8%b6%d8%b9-%d8%a8%d8%a7%d9%81%d9%8a%d8%aa-%d9%88%d8%ba%d8%b1%d9%88%d8%b1-%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d9%88%d8%ac%d9%87%d8%a7%d9%86?traffic_source=rss",
-   "time": "2026-12-08T23:31:18+00:00"
+   "title": "هل تشتري العطر بأذنيك؟ كيف يصنع المؤثرون ذائقتك العطرية؟",
+   "link": "https://www.aljazeera.net/lifestyle/2026/12/9/%d9%87%d9%84-%d8%aa%d8%b4%d8%aa%d8%b1%d9%8a-%d8%a7%d9%84%d8%b9%d8%b7%d8%b1-%d8%a8%d8%a3%d8%b0%d9%86%d9%8a%d9%83-%d9%83%d9%8a%d9%81-%d9%8a%d8%b5%d9%86%d8%b9?traffic_source=rss",
+   "time": "2026-12-09T01:37:01+00:00"
   },
   {
-   "title": "بفارق صوت واحد.. اتفاق ترمب النووي مع السعودية يتجاوز مجلس الشيوخ",
-   "link": "https://www.aljazeera.net/news/2026/12/9/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%8a%d8%b3%d9%82%d8%b7-%d9%85%d8%b3%d8%b9%d9%89?traffic_source=rss",
-   "time": "2026-12-08T23:31:08+00:00"
+   "title": "أفغانستان تقصف بلوشستان ردا على غارة باكستانية في نيمروز",
+   "link": "https://www.aljazeera.net/news/2026/12/9/%d8%a3%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d9%82%d8%b5%d9%81-%d8%a8%d9%84%d9%88%d8%b4%d8%b3%d8%aa%d8%a7%d9%86-%d8%b1%d8%af%d8%a7-%d8%b9%d9%84%d9%89-%d8%ba%d8%a7%d8%b1%d8%a9?traffic_source=rss",
+   "time": "2026-12-09T00:50:39+00:00"
   }
  ],
  "team": {
@@ -389,7 +389,7 @@
     "Fajr": "04:48",
     "Sunrise": "06:09",
     "Dhuhr": "11:27",
-    "Asr": "14:25",
+    "Asr": "14:26",
     "Maghrib": "16:45",
     "Isha": "18:15"
    },
