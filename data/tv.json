@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:52:09+00:00",
+ "updated": "2026-12-11T15:46:38+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,14 +8,14 @@
  },
  "news": [
   {
-   "title": "\"المصري المؤقت\" يكمل الموسم.. الأهلي يعلن استمرار سامي قمصان",
-   "link": "https://www.aljazeera.net/sport/2026/12/11/%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d8%a7%d9%84%d9%85%d8%a4%d9%82%d8%aa-%d9%8a%d9%83%d9%85%d9%84-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a?traffic_source=rss",
-   "time": "2026-12-11T10:11:05+00:00"
+   "title": "جيمس أنجلتون: رجل الاستخبارات الأمريكية الذي كرمته إسرائيل",
+   "link": "https://www.aljazeera.net/politics/2026/12/11/%d8%ac%d9%8a%d9%85%d8%b3-%d8%a3%d9%86%d8%ac%d9%84%d8%aa%d9%88%d9%86-%d8%b1%d8%ac%d9%84-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ae%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa?traffic_source=rss",
+   "time": "2026-12-11T12:01:12+00:00"
   },
   {
-   "title": "مجلس النواب التونسي يحيل مشروع موازنة الدولة إلى الرئيس للتصديق النهائي",
-   "link": "https://www.aljazeera.net/video/2026/12/11/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%86%d9%88%d8%a7%d8%a8-%d8%a7%d9%84%d8%aa%d9%88%d9%86%d8%b3%d9%8a-%d9%8a%d8%ad%d9%8a%d9%84-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%85%d9%88%d8%a7%d8%b2%d9%86%d8%a9?traffic_source=rss",
-   "time": "2026-12-11T10:03:18+00:00"
+   "title": "لماذا تهدد النيجر بسحب الجنسية من عرب المحاميد وترحيلهم؟",
+   "link": "https://www.aljazeera.net/politics/2026/12/11/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%87%d8%af%d8%af-%d8%a7%d9%84%d9%86%d9%8a%d8%ac%d8%b1-%d8%a8%d8%b3%d8%ad%d8%a8-%d8%a7%d9%84%d8%ac%d9%86%d8%b3%d9%8a%d8%a9-%d9%85%d9%86-%d8%b9%d8%b1%d8%a8?traffic_source=rss",
+   "time": "2026-12-11T11:59:35+00:00"
   }
  ],
  "team": {
@@ -46,7 +46,7 @@
    "time": "2026-12-10T20:00:00+00:00"
   },
   "table": {
-   "updated": "2026-12-11T07:59:09+00:00",
+   "updated": "2026-12-11T15:46:38+00:00",
    "league": "Italian Serie A",
    "season": "2026-2027",
    "size": 20,
