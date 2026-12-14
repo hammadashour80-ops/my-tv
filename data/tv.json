@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:18:57+00:00",
+ "updated": "2026-12-14T07:51:06+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,29 +8,29 @@
  },
  "news": [
   {
-   "title": "البابا ليو الـ14 يضم 7 كرادلة جدد لمجمع الفاتيكان.. تعرّف إليهم",
-   "link": "https://www.aljazeera.net/news/2026/12/13/%d9%83%d8%b1%d8%a7%d8%af%d9%84%d8%a9-%d8%ac%d8%af%d8%af-%d8%a8%d8%a7%d8%a8%d8%a7-%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d9%8a%d9%83%d8%a7%d9%86?traffic_source=rss",
-   "time": "2026-12-13T14:00:39+00:00"
+   "title": "فيتنام تمنح ترخيصا لبناء برج ترمب بـ920 مليون دولار",
+   "link": "https://www.aljazeera.net/ebusiness/2026/12/14/%d9%81%d9%8a%d8%aa%d9%86%d8%a7%d9%85-%d8%aa%d9%85%d9%86%d8%ad-%d8%aa%d8%b1%d8%ae%d9%8a%d8%b5%d8%a7-%d9%84%d8%a8%d9%86%d8%a7%d8%a1-%d8%a8%d8%b1%d8%ac-%d8%aa%d8%b1%d9%85%d8%a8-%d8%a8%d9%80920?traffic_source=rss",
+   "time": "2026-12-14T04:33:38+00:00"
   },
   {
-   "title": "من حرب التصريحات إلى الردع النووي.. لماذا يصعّد بوتين لهجته ضد أوروبا؟",
-   "link": "https://www.aljazeera.net/politics/2026/12/13/%d9%85%d9%86-%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad%d8%a7%d8%aa-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b1%d8%af%d8%b9-%d8%a7%d9%84%d9%86%d9%88%d9%88%d9%8a?traffic_source=rss",
-   "time": "2026-12-13T13:59:07+00:00"
+   "title": "شتاء إيران القاسي.. أمريكا تحاصر الحدود والإنفلونزا ونقص الغاز يحاصران المواطن",
+   "link": "https://www.aljazeera.net/politics/2026/12/14/%d8%b4%d8%aa%d8%a7%d8%a1-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%82%d8%a7%d8%b3%d9%8a-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7-%d8%aa%d8%ad%d8%a7%d8%b5%d8%b1-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af?traffic_source=rss",
+   "time": "2026-12-14T04:23:39+00:00"
   }
  ],
  "team": {
   "next": {
-   "home_id": "133670",
-   "away_id": "133667",
-   "home": "Napoli",
-   "away": "AC Milan",
-   "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/l8qyxv1742982541.png",
-   "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png",
+   "home_id": "133667",
+   "away_id": "134243",
+   "home": "AC Milan",
+   "away": "Como",
+   "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png",
+   "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/02x81t1627405841.png",
    "home_score": null,
    "away_score": null,
    "league": "Italian Serie A",
-   "venue": "Stadio Diego Armando Maradona",
-   "time": "2026-12-13T19:45:00+00:00"
+   "venue": "Stadio Giuseppe Meazza",
+   "time": "2026-12-19T17:00:00+00:00"
   },
   "last": {
    "home_id": "133667",
@@ -46,7 +46,7 @@
    "time": "2026-12-10T20:00:00+00:00"
   },
   "table": {
-   "updated": "2026-12-13T15:19:46+00:00",
+   "updated": "2026-12-14T07:51:06+00:00",
    "league": "Italian Serie A",
    "season": "2026-2027",
    "size": 20,
@@ -65,6 +65,32 @@
      "rank": 1
     },
     {
+     "id": "133681",
+     "name": "Inter Milan",
+     "played": 15,
+     "won": 10,
+     "drawn": 4,
+     "lost": 1,
+     "gf": 43,
+     "ga": 24,
+     "points": 34,
+     "gd": 19,
+     "rank": 2
+    },
+    {
+     "id": "133667",
+     "name": "AC Milan",
+     "played": 15,
+     "won": 10,
+     "drawn": 4,
+     "lost": 1,
+     "gf": 31,
+     "ga": 15,
+     "points": 34,
+     "gd": 16,
+     "rank": 3
+    },
+    {
      "id": "133682",
      "name": "Roma",
      "played": 15,
@@ -75,32 +101,6 @@
      "ga": 14,
      "points": 33,
      "gd": 27,
-     "rank": 2
-    },
-    {
-     "id": "133681",
-     "name": "Inter Milan",
-     "played": 15,
-     "won": 10,
-     "drawn": 3,
-     "lost": 2,
-     "gf": 42,
-     "ga": 24,
-     "points": 33,
-     "gd": 18,
-     "rank": 3
-    },
-    {
-     "id": "133667",
-     "name": "AC Milan",
-     "played": 14,
-     "won": 10,
-     "drawn": 3,
-     "lost": 1,
-     "gf": 30,
-     "ga": 14,
-     "points": 33,
-     "gd": 16,
      "rank": 4
     },
     {
@@ -158,13 +158,13 @@
     {
      "id": "133670",
      "name": "Napoli",
-     "played": 14,
+     "played": 15,
      "won": 5,
-     "drawn": 4,
+     "drawn": 5,
      "lost": 5,
-     "gf": 19,
-     "ga": 15,
-     "points": 19,
+     "gf": 20,
+     "ga": 16,
+     "points": 20,
      "gd": 4,
      "rank": 9
     },
@@ -182,19 +182,6 @@
      "rank": 10
     },
     {
-     "id": "133687",
-     "name": "Torino",
-     "played": 15,
-     "won": 5,
-     "drawn": 3,
-     "lost": 7,
-     "gf": 21,
-     "ga": 24,
-     "points": 18,
-     "gd": -3,
-     "rank": 11
-    },
-    {
      "id": "133675",
      "name": "Genoa",
      "played": 14,
@@ -205,7 +192,7 @@
      "ga": 22,
      "points": 17,
      "gd": -7,
-     "rank": 12
+     "rank": 11
     },
     {
      "id": "134783",
@@ -218,6 +205,19 @@
      "ga": 21,
      "points": 17,
      "gd": -10,
+     "rank": 12
+    },
+    {
+     "id": "133687",
+     "name": "Torino",
+     "played": 15,
+     "won": 4,
+     "drawn": 4,
+     "lost": 7,
+     "gf": 21,
+     "ga": 25,
+     "points": 16,
+     "gd": -4,
      "rank": 13
     },
     {
@@ -249,14 +249,14 @@
     {
      "id": "133674",
      "name": "Fiorentina",
-     "played": 14,
+     "played": 15,
      "won": 3,
      "drawn": 3,
-     "lost": 8,
+     "lost": 9,
      "gf": 20,
-     "ga": 30,
+     "ga": 31,
      "points": 12,
-     "gd": -10,
+     "gd": -11,
      "rank": 16
     },
     {
@@ -273,6 +273,19 @@
      "rank": 17
     },
     {
+     "id": "135728",
+     "name": "Parma",
+     "played": 15,
+     "won": 3,
+     "drawn": 2,
+     "lost": 10,
+     "gf": 11,
+     "ga": 26,
+     "points": 11,
+     "gd": -15,
+     "rank": 18
+    },
+    {
      "id": "134234",
      "name": "Venezia",
      "played": 15,
@@ -283,7 +296,7 @@
      "ga": 26,
      "points": 11,
      "gd": -16,
-     "rank": 18
+     "rank": 19
     },
     {
      "id": "133679",
@@ -296,49 +309,21 @@
      "ga": 33,
      "points": 9,
      "gd": -17,
-     "rank": 19
-    },
-    {
-     "id": "135728",
-     "name": "Parma",
-     "played": 14,
-     "won": 2,
-     "drawn": 2,
-     "lost": 10,
-     "gf": 10,
-     "ga": 26,
-     "points": 8,
-     "gd": -16,
      "rank": 20
     }
    ]
   },
   "standing": {
-   "rank": 4,
-   "points": 33,
-   "played": 14,
+   "rank": 3,
+   "points": 34,
+   "played": 15,
    "won": 10,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 1,
    "gd": 16
   }
  },
  "prayers": {
-  "2026-12-11": {
-   "times": {
-    "Fajr": "04:48",
-    "Sunrise": "06:09",
-    "Dhuhr": "11:27",
-    "Asr": "14:25",
-    "Maghrib": "16:45",
-    "Isha": "18:15"
-   },
-   "hijri": {
-    "day": "2",
-    "month": "رَجَب",
-    "year": "1448"
-   }
-  },
   "2026-12-12": {
    "times": {
     "Fajr": "04:48",
@@ -410,6 +395,21 @@
    },
    "hijri": {
     "day": "7",
+    "month": "رَجَب",
+    "year": "1448"
+   }
+  },
+  "2026-12-17": {
+   "times": {
+    "Fajr": "04:51",
+    "Sunrise": "06:13",
+    "Dhuhr": "11:30",
+    "Asr": "14:28",
+    "Maghrib": "16:47",
+    "Isha": "18:17"
+   },
+   "hijri": {
+    "day": "8",
     "month": "رَجَب",
     "year": "1448"
    }
