@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:23:57+00:00",
+ "updated": "2026-12-19T22:06:08+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,30 +8,18 @@
  },
  "news": [
   {
-   "title": "بنغلاديش.. 5 قتلى وعشرات المصابين في اشتباكات مع أنصار الشيخة حسينة",
-   "link": "https://www.aljazeera.net/news/2026/12/19/%d8%a8%d9%86%d8%ba%d9%84%d8%a7%d8%af%d9%8a%d8%b4-5-%d9%82%d8%aa%d9%84%d9%89-%d9%88%d8%b9%d8%b4%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d8%a8%d9%8a%d9%86-%d9%81%d9%8a?traffic_source=rss",
-   "time": "2026-12-19T14:50:03+00:00"
+   "title": "بعد 47 عاما من الجدل.. الإيرانيات ينتزعن حق قيادة الدراجات النارية",
+   "link": "https://www.aljazeera.net/family/2026/12/20/%d8%a8%d8%b9%d8%af-47-%d8%b9%d8%a7%d9%85%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%ac%d8%af%d9%84-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a%d8%a7%d8%aa-%d9%8a%d9%86%d8%aa%d8%b2%d8%b9%d9%86?traffic_source=rss",
+   "time": "2026-12-19T18:45:48+00:00"
   },
   {
-   "title": "كيف صنعت فرنسا \"الشاب العربي\"؟.. كتاب يفتح الملف بعد عقدين",
-   "link": "https://www.aljazeera.net/culture/2026/12/19/%d8%a7%d9%84%d8%b4%d8%a7%d8%a8-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%81%d9%8a-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d9%83%d9%8a%d9%81-%d8%aa%d8%b5%d9%86%d8%b9?traffic_source=rss",
-   "time": "2026-12-19T14:46:00+00:00"
+   "title": "كأس الكونفدرالية.. أهلي طرابلس يسحق ديربان سيتي والجيش الملكي يخطف فوزا قاتلا",
+   "link": "https://www.aljazeera.net/sport/2026/12/20/%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d9%83%d9%88%d9%86%d9%81%d8%af%d8%b1%d8%a7%d9%84%d9%8a%d8%a9-%d8%a3%d9%87%d9%84%d9%8a-%d8%b7%d8%b1%d8%a7%d8%a8%d9%84%d8%b3-%d9%8a%d8%b3%d8%ad%d9%82?traffic_source=rss",
+   "time": "2026-12-19T18:36:40+00:00"
   }
  ],
  "team": {
-  "next": {
-   "home_id": "133667",
-   "away_id": "134243",
-   "home": "AC Milan",
-   "away": "Como",
-   "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png",
-   "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/02x81t1627405841.png",
-   "home_score": "1",
-   "away_score": "0",
-   "league": "Italian Serie A",
-   "venue": "Stadio Giuseppe Meazza",
-   "time": "2026-12-19T17:00:00+00:00"
-  },
+  "next": null,
   "last": {
    "home_id": "133667",
    "away_id": "133603",
@@ -46,7 +34,7 @@
    "time": "2026-12-10T20:00:00+00:00"
   },
   "table": {
-   "updated": "2026-12-19T14:08:43+00:00",
+   "updated": "2026-12-19T22:06:08+00:00",
    "league": "Italian Serie A",
    "season": "2026-2027",
    "size": 20,
@@ -80,41 +68,54 @@
     {
      "id": "133667",
      "name": "AC Milan",
-     "played": 15,
+     "played": 16,
      "won": 10,
-     "drawn": 4,
+     "drawn": 5,
      "lost": 1,
-     "gf": 31,
-     "ga": 15,
-     "points": 34,
+     "gf": 32,
+     "ga": 16,
+     "points": 35,
      "gd": 16,
      "rank": 3
     },
     {
      "id": "133682",
      "name": "Roma",
-     "played": 15,
+     "played": 16,
      "won": 10,
      "drawn": 3,
-     "lost": 2,
+     "lost": 3,
      "gf": 41,
-     "ga": 14,
+     "ga": 17,
      "points": 33,
-     "gd": 27,
+     "gd": 24,
      "rank": 4
     },
     {
      "id": "134243",
      "name": "Como",
-     "played": 15,
+     "played": 16,
      "won": 10,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 3,
-     "gf": 25,
-     "ga": 13,
-     "points": 32,
+     "gf": 26,
+     "ga": 14,
+     "points": 33,
      "gd": 12,
      "rank": 5
+    },
+    {
+     "id": "133676",
+     "name": "Juventus",
+     "played": 16,
+     "won": 8,
+     "drawn": 3,
+     "lost": 5,
+     "gf": 27,
+     "ga": 17,
+     "points": 27,
+     "gd": 10,
+     "rank": 6
     },
     {
      "id": "133818",
@@ -127,19 +128,6 @@
      "ga": 32,
      "points": 27,
      "gd": 5,
-     "rank": 6
-    },
-    {
-     "id": "133676",
-     "name": "Juventus",
-     "played": 15,
-     "won": 7,
-     "drawn": 3,
-     "lost": 5,
-     "gf": 24,
-     "ga": 17,
-     "points": 24,
-     "gd": 7,
      "rank": 7
     },
     {
@@ -237,13 +225,13 @@
      "id": "133701",
      "name": "Sassuolo",
      "played": 16,
-     "won": 3,
-     "drawn": 4,
+     "won": 4,
+     "drawn": 3,
      "lost": 9,
-     "gf": 18,
-     "ga": 33,
-     "points": 13,
-     "gd": -15,
+     "gf": 22,
+     "ga": 34,
+     "points": 15,
+     "gd": -12,
      "rank": 15
     },
     {
@@ -273,19 +261,6 @@
      "rank": 17
     },
     {
-     "id": "135728",
-     "name": "Parma",
-     "played": 16,
-     "won": 3,
-     "drawn": 3,
-     "lost": 10,
-     "gf": 11,
-     "ga": 26,
-     "points": 12,
-     "gd": -15,
-     "rank": 18
-    },
-    {
      "id": "134234",
      "name": "Venezia",
      "played": 15,
@@ -296,6 +271,19 @@
      "ga": 26,
      "points": 11,
      "gd": -16,
+     "rank": 18
+    },
+    {
+     "id": "135728",
+     "name": "Parma",
+     "played": 16,
+     "won": 3,
+     "drawn": 2,
+     "lost": 11,
+     "gf": 12,
+     "ga": 30,
+     "points": 11,
+     "gd": -18,
      "rank": 19
     },
     {
@@ -315,10 +303,10 @@
   },
   "standing": {
    "rank": 3,
-   "points": 34,
-   "played": 15,
+   "points": 35,
+   "played": 16,
    "won": 10,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 1,
    "gd": 16
   }
