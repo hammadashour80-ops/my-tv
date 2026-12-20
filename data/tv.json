@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:17:08+00:00",
+ "updated": "2026-12-20T12:32:05+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,14 +8,14 @@
  },
  "news": [
   {
-   "title": "مستشفى شهداء الأقصى: شهيدان ومصابون في قصف إسرائيلي جنوبي مدينة دير البلح وسط قطاع غزة",
-   "link": "https://www.aljazeera.net/news/2026/12/20/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%b4%d9%87%d8%af%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d9%82%d8%b5%d9%89-%d8%b4%d9%87%d9%8a%d8%af%d8%a7%d9%86-%d9%88%d9%85%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%81%d9%8a?traffic_source=rss",
-   "time": "2026-12-20T02:44:47+00:00"
+   "title": "\"هسيبك عشان أكل عيشك\".. لفتة إنسانية لضابط مرور بالأقصر مع عامل توصيل تثير الإعجاب",
+   "link": "https://www.aljazeera.net/news/2026/12/20/%d9%87%d8%b3%d9%8a%d8%a8%d9%83-%d8%b9%d8%b4%d8%a7%d9%86-%d8%a3%d9%83%d9%84-%d8%b9%d9%8a%d8%b4%d9%83-%d9%84%d9%81%d8%aa%d8%a9-%d8%a5%d9%86%d8%b3%d8%a7%d9%86%d9%8a%d8%a9?traffic_source=rss",
+   "time": "2026-12-20T09:13:39+00:00"
   },
   {
-   "title": "غابت القمصان السود وحضر الرداء الأبيض والورود.. حزب الله يبرز \"قواه الناعمة\" في الاحتجاجات",
-   "link": "https://www.aljazeera.net/politics/2026/12/20/%d8%ba%d8%a7%d8%a8%d8%aa-%d8%a7%d9%84%d9%82%d9%85%d8%b5%d8%a7%d9%86-%d8%a7%d9%84%d8%b3%d9%88%d8%af-%d9%88%d8%ad%d8%b6%d8%b1-%d8%a7%d9%84%d8%b1%d8%af%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d8%a8%d9%8a%d8%b6?traffic_source=rss",
-   "time": "2026-12-20T02:37:32+00:00"
+   "title": "وزير خارجية نيبال يزور المصابين بالقصف الإسرائيلي على قوات \"أندوف\" بسوريا",
+   "link": "https://www.aljazeera.net/news/2026/12/20/%d9%88%d8%b2%d9%8a%d8%b1-%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d9%86%d9%8a%d8%a8%d8%a7%d9%84-%d9%8a%d8%b7%d9%84%d8%b9-%d8%b9%d9%84%d9%89-%d8%a3%d9%88%d8%b6%d8%a7%d8%b9?traffic_source=rss",
+   "time": "2026-12-20T08:54:13+00:00"
   }
  ],
  "team": {
@@ -46,7 +46,7 @@
    "time": "2026-12-19T17:00:00+00:00"
   },
   "table": {
-   "updated": "2026-12-20T06:17:08+00:00",
+   "updated": "2026-12-20T12:32:05+00:00",
    "league": "Italian Serie A",
    "season": "2026-2027",
    "size": 20,
@@ -143,19 +143,6 @@
      "rank": 7
     },
     {
-     "id": "134781",
-     "name": "Bologna",
-     "played": 15,
-     "won": 6,
-     "drawn": 4,
-     "lost": 5,
-     "gf": 19,
-     "ga": 17,
-     "points": 22,
-     "gd": 2,
-     "rank": 8
-    },
-    {
      "id": "134782",
      "name": "Atalanta",
      "played": 15,
@@ -164,6 +151,19 @@
      "lost": 5,
      "gf": 28,
      "ga": 27,
+     "points": 22,
+     "gd": 1,
+     "rank": 8
+    },
+    {
+     "id": "134781",
+     "name": "Bologna",
+     "played": 16,
+     "won": 6,
+     "drawn": 4,
+     "lost": 6,
+     "gf": 19,
+     "ga": 18,
      "points": 22,
      "gd": 1,
      "rank": 9
@@ -234,6 +234,19 @@
      "rank": 14
     },
     {
+     "id": "133674",
+     "name": "Fiorentina",
+     "played": 16,
+     "won": 4,
+     "drawn": 3,
+     "lost": 9,
+     "gf": 21,
+     "ga": 31,
+     "points": 15,
+     "gd": -10,
+     "rank": 15
+    },
+    {
      "id": "133701",
      "name": "Sassuolo",
      "played": 16,
@@ -244,7 +257,7 @@
      "ga": 34,
      "points": 15,
      "gd": -12,
-     "rank": 15
+     "rank": 16
     },
     {
      "id": "133678",
@@ -257,19 +270,6 @@
      "ga": 33,
      "points": 13,
      "gd": -18,
-     "rank": 16
-    },
-    {
-     "id": "133674",
-     "name": "Fiorentina",
-     "played": 15,
-     "won": 3,
-     "drawn": 3,
-     "lost": 9,
-     "gf": 20,
-     "ga": 31,
-     "points": 12,
-     "gd": -11,
      "rank": 17
     },
     {
