@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:06:08+00:00",
+ "updated": "2026-12-20T00:55:32+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,30 +8,42 @@
  },
  "news": [
   {
-   "title": "بعد 47 عاما من الجدل.. الإيرانيات ينتزعن حق قيادة الدراجات النارية",
-   "link": "https://www.aljazeera.net/family/2026/12/20/%d8%a8%d8%b9%d8%af-47-%d8%b9%d8%a7%d9%85%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%ac%d8%af%d9%84-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a%d8%a7%d8%aa-%d9%8a%d9%86%d8%aa%d8%b2%d8%b9%d9%86?traffic_source=rss",
-   "time": "2026-12-19T18:45:48+00:00"
+   "title": "الدرس المكسيكي.. حين بنى الرئيس مجده بالقروض ودفع الشعب الثمن",
+   "link": "https://www.aljazeera.net/opinions/2026/12/20/%d8%a7%d9%84%d8%af%d8%b1%d8%b3-%d8%a7%d9%84%d9%85%d9%83%d8%b3%d9%8a%d9%83%d9%8a-%d8%ad%d9%8a%d9%86-%d8%a8%d9%86%d9%89-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%ac%d8%af%d9%87?traffic_source=rss",
+   "time": "2026-12-19T21:11:05+00:00"
   },
   {
-   "title": "كأس الكونفدرالية.. أهلي طرابلس يسحق ديربان سيتي والجيش الملكي يخطف فوزا قاتلا",
-   "link": "https://www.aljazeera.net/sport/2026/12/20/%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d9%83%d9%88%d9%86%d9%81%d8%af%d8%b1%d8%a7%d9%84%d9%8a%d8%a9-%d8%a3%d9%87%d9%84%d9%8a-%d8%b7%d8%b1%d8%a7%d8%a8%d9%84%d8%b3-%d9%8a%d8%b3%d8%ad%d9%82?traffic_source=rss",
-   "time": "2026-12-19T18:36:40+00:00"
+   "title": "مأزق سكروج.. شبح إبستين يطارد ترمب",
+   "link": "https://www.aljazeera.net/politics/2026/12/20/%d9%87%d9%84-%d9%8a%d9%88%d8%a7%d8%ac%d9%87-%d8%aa%d8%b1%d9%85%d8%a8-%d9%85%d8%b5%d9%8a%d8%b1-%d8%b3%d9%83%d8%b1%d9%88%d8%ac-%d9%82%d8%b6%d9%8a%d8%a9-%d8%a5%d8%a8%d8%b3%d8%aa%d9%8a%d9%86?traffic_source=rss",
+   "time": "2026-12-19T20:43:21+00:00"
   }
  ],
  "team": {
-  "next": null,
+  "next": {
+   "home_id": "134270",
+   "away_id": "133667",
+   "home": "Monza",
+   "away": "AC Milan",
+   "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/bxearg1603170113.png",
+   "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png",
+   "home_score": null,
+   "away_score": null,
+   "league": "Italian Serie A",
+   "venue": "U-Power Stadium",
+   "time": "2027-01-02T19:45:00+00:00"
+  },
   "last": {
    "home_id": "133667",
-   "away_id": "133603",
+   "away_id": "134243",
    "home": "AC Milan",
-   "away": "Sunderland",
+   "away": "Como",
    "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png",
-   "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png",
-   "home_score": "3",
-   "away_score": "0",
-   "league": "UEFA Europa League",
+   "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/02x81t1627405841.png",
+   "home_score": "1",
+   "away_score": "1",
+   "league": "Italian Serie A",
    "venue": "Stadio Giuseppe Meazza",
-   "time": "2026-12-10T20:00:00+00:00"
+   "time": "2026-12-19T17:00:00+00:00"
   },
   "table": {
    "updated": "2026-12-19T22:06:08+00:00",
@@ -312,21 +324,6 @@
   }
  },
  "prayers": {
-  "2026-12-17": {
-   "times": {
-    "Fajr": "04:51",
-    "Sunrise": "06:13",
-    "Dhuhr": "11:30",
-    "Asr": "14:28",
-    "Maghrib": "16:47",
-    "Isha": "18:17"
-   },
-   "hijri": {
-    "day": "8",
-    "month": "رَجَب",
-    "year": "1448"
-   }
-  },
   "2026-12-18": {
    "times": {
     "Fajr": "04:52",
@@ -398,6 +395,21 @@
    },
    "hijri": {
     "day": "13",
+    "month": "رَجَب",
+    "year": "1448"
+   }
+  },
+  "2026-12-23": {
+   "times": {
+    "Fajr": "04:54",
+    "Sunrise": "06:16",
+    "Dhuhr": "11:33",
+    "Asr": "14:30",
+    "Maghrib": "16:50",
+    "Isha": "18:20"
+   },
+   "hijri": {
+    "day": "14",
     "month": "رَجَب",
     "year": "1448"
    }
