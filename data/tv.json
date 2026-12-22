@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:32:53+00:00",
+ "updated": "2026-12-22T07:31:15+00:00",
  "config": {
   "city_ar": "الدوحة",
   "timezone": "Asia/Qatar",
@@ -8,14 +8,14 @@
  },
  "news": [
   {
-   "title": "برشلونة يغلق ملف الموهبة المغربية.. لماذا انهارت صفقة إلياس الحيداوي؟",
-   "link": "https://www.aljazeera.net/sport/2026/12/22/%d8%a5%d9%84%d9%8a%d8%a7%d8%b3-%d8%a7%d9%84%d8%ad%d9%8a%d8%af%d8%a7%d9%88%d9%8a-%d9%85%d9%81%d8%a7%d9%88%d8%b6%d8%a7%d8%aa-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d8%a3%d9%8a%d8%a7%d9%83%d8%b3?traffic_source=rss",
-   "time": "2026-12-21T21:00:00+00:00"
+   "title": "مجتبى خامنئي يرفض مرجعية التقليد.. ما الذي تخلى عنه وما الذي بقي له؟",
+   "link": "https://www.aljazeera.net/politics/2026/12/22/%d9%85%d8%ac%d8%aa%d8%a8%d9%89-%d8%ae%d8%a7%d9%85%d9%86%d8%a6%d9%8a-%d9%8a%d8%b1%d9%81%d8%b6-%d8%a7%d9%84%d9%85%d8%b1%d8%ac%d8%b9%d9%8a%d8%a9-%d8%a3%d9%8a%d9%86-%d8%aa%d9%86%d8%aa%d9%87%d9%8a?traffic_source=rss",
+   "time": "2026-12-22T03:52:40+00:00"
   },
   {
-   "title": "​معركة كسر العظم في تعز.. 77 غارة ومحاولة تطويق والحصار مستمر",
-   "link": "https://www.aljazeera.net/politics/2026/12/22/%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d9%83%d8%b3%d8%b1-%d8%a7%d9%84%d8%b9%d8%b8%d9%85-%d9%81%d9%8a-%d8%aa%d8%b9%d8%b2-77-%d8%ba%d8%a7%d8%b1%d8%a9-%d9%88%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a9?traffic_source=rss",
-   "time": "2026-12-21T20:47:38+00:00"
+   "title": "بعد تجسسه لصالح كوبا.. سفير أمريكي سابق يوافق على سحب جنسيته",
+   "link": "https://www.aljazeera.net/news/2026/12/22/%d8%a8%d8%b9%d8%af-%d8%aa%d8%ac%d8%b3%d8%b3%d9%87-%d9%84%d8%b5%d8%a7%d9%84%d8%ad-%d9%83%d9%88%d8%a8%d8%a7-%d8%b3%d9%81%d9%8a%d8%b1-%d8%a3%d9%85%d9%8a%d8%b1%d9%83%d9%8a-%d8%b3%d8%a7%d8%a8%d9%82?traffic_source=rss",
+   "time": "2026-12-22T03:52:35+00:00"
   }
  ],
  "team": {
@@ -46,7 +46,7 @@
    "time": "2026-12-19T17:00:00+00:00"
   },
   "table": {
-   "updated": "2026-12-22T00:32:53+00:00",
+   "updated": "2026-12-22T07:31:15+00:00",
    "league": "Italian Serie A",
    "season": "2026-2027",
    "size": 20,
