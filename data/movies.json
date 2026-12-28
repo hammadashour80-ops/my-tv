@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-21",
+"updated": "2026-12-28",
 "films": [
 {
 "imdb": "tt0111161",
 "title": "The Shawshank Redemption",
 "year": "1994",
 "rating": 9.3,
-"votes": 3276093,
+"votes": 3279255,
 "minutes": 142,
 "genres": [
 "Drama"
@@ -22,7 +22,7 @@
 "title": "The Godfather",
 "year": "1972",
 "rating": 9.2,
-"votes": 2279478,
+"votes": 2281487,
 "minutes": 175,
 "genres": [
 "Crime",
@@ -39,7 +39,7 @@
 "title": "The Dark Knight",
 "year": "2008",
 "rating": 9.1,
-"votes": 3262051,
+"votes": 3265607,
 "minutes": 152,
 "genres": [
 "Action",
@@ -57,7 +57,7 @@
 "title": "The Chaos Class",
 "year": "1975",
 "rating": 9.1,
-"votes": 47147,
+"votes": 47174,
 "minutes": 85,
 "genres": [
 "Comedy"
@@ -73,7 +73,7 @@
 "title": "The Lord of the Rings: The Return of the King",
 "year": "2003",
 "rating": 9.0,
-"votes": 2215172,
+"votes": 2217423,
 "minutes": 201,
 "genres": [
 "Adventure",
@@ -91,7 +91,7 @@
 "title": "Schindler's List",
 "year": "1993",
 "rating": 9.0,
-"votes": 1618021,
+"votes": 1619256,
 "minutes": 196,
 "genres": [
 "Biography",
@@ -109,7 +109,7 @@
 "title": "The Godfather Part II",
 "year": "1974",
 "rating": 9.0,
-"votes": 1528560,
+"votes": 1529904,
 "minutes": 202,
 "genres": [
 "Crime",
@@ -126,7 +126,7 @@
 "title": "12 Angry Men",
 "year": "1957",
 "rating": 9.0,
-"votes": 1016741,
+"votes": 1018105,
 "minutes": 96,
 "genres": [
 "Crime",
@@ -143,7 +143,7 @@
 "title": "The Lord of the Rings: The Fellowship of the Ring",
 "year": "2001",
 "rating": 8.9,
-"votes": 2260737,
+"votes": 2263475,
 "minutes": 178,
 "genres": [
 "Adventure",
@@ -154,14 +154,14 @@
 "title_ar": "سيد الخواتم: رفقة الخاتم",
 "about": "سيد الخواتم: رفقة الخاتم هو فيلم فنتازيا ملحمي صدر سنة 2001 للمخرج بيتر جاكسون وهو الأول ضمن ثلاثية سيد الخواتم المبني على المجلد الأول لرواية سيد الخواتم الذي يحمل نفس الاسم للكاتب ج. ر. ر. تولكين. أتبع الفيلم بكل من سيد الخواتم: البرجان وسيد الخواتم: عودة الملك.",
 "about_lang": "ar",
-"poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/LotR21.png/330px-LotR21.png?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+"poster": null
 },
 {
 "imdb": "tt33175825",
 "title": "Attack on Titan: The Last Attack",
 "year": "2024",
 "rating": 8.9,
-"votes": 42498,
+"votes": 42998,
 "minutes": 144,
 "genres": [
 "Action",
@@ -179,7 +179,7 @@
 "title": "David Attenborough: A Life on Our Planet",
 "year": "2020",
 "rating": 8.9,
-"votes": 36631,
+"votes": 36658,
 "minutes": 83,
 "genres": [
 "Biography",
@@ -196,7 +196,7 @@
 "title": "Inception",
 "year": "2010",
 "rating": 8.8,
-"votes": 2900168,
+"votes": 2903226,
 "minutes": 148,
 "genres": [
 "Adventure",
@@ -214,7 +214,7 @@
 "title": "Fight Club",
 "year": "1999",
 "rating": 8.8,
-"votes": 2694320,
+"votes": 2697318,
 "minutes": 139,
 "genres": [
 "Crime",
@@ -232,7 +232,7 @@
 "title": "Forrest Gump",
 "year": "1994",
 "rating": 8.8,
-"votes": 2561151,
+"votes": 2563297,
 "minutes": 141,
 "genres": [
 "Drama",
@@ -249,7 +249,7 @@
 "title": "Pulp Fiction",
 "year": "1994",
 "rating": 8.8,
-"votes": 2490452,
+"votes": 2492333,
 "minutes": 154,
 "genres": [
 "Crime",
@@ -266,7 +266,7 @@
 "title": "The Lord of the Rings: The Two Towers",
 "year": "2002",
 "rating": 8.8,
-"votes": 2003841,
+"votes": 2005964,
 "minutes": 179,
 "genres": [
 "Adventure",
@@ -284,7 +284,7 @@
 "title": "The Good, the Bad and the Ugly",
 "year": "1966",
 "rating": 8.8,
-"votes": 909280,
+"votes": 910722,
 "minutes": 178,
 "genres": [
 "Adventure",
@@ -302,7 +302,7 @@
 "title": "Mirror Game",
 "year": "2016",
 "rating": 8.8,
-"votes": 31257,
+"votes": 31266,
 "minutes": 147,
 "genres": [
 "Crime",
@@ -320,7 +320,7 @@
 "title": "Tosun Pasha",
 "year": "1976",
 "rating": 8.8,
-"votes": 26932,
+"votes": 26954,
 "minutes": 90,
 "genres": [
 "Comedy",
@@ -337,7 +337,7 @@
 "title": "Interstellar",
 "year": "2014",
 "rating": 8.7,
-"votes": 2648812,
+"votes": 2653043,
 "minutes": 169,
 "genres": [
 "Adventure",
@@ -354,7 +354,7 @@
 "title": "The Matrix",
 "year": "1999",
 "rating": 8.7,
-"votes": 2301494,
+"votes": 2303493,
 "minutes": 136,
 "genres": [
 "Action",
@@ -371,7 +371,7 @@
 "title": "Star Wars: Episode V - The Empire Strikes Back",
 "year": "1980",
 "rating": 8.7,
-"votes": 1537776,
+"votes": 1539105,
 "minutes": 124,
 "genres": [
 "Adventure",
@@ -389,7 +389,7 @@
 "title": "GoodFellas",
 "year": "1990",
 "rating": 8.7,
-"votes": 1428563,
+"votes": 1429872,
 "minutes": 145,
 "genres": [
 "Biography",
@@ -404,10 +404,10 @@
 },
 {
 "imdb": "tt28089784",
-"title": "Punjab '95",
+"title": "Satluj",
 "year": "2026",
 "rating": 8.7,
-"votes": 107187,
+"votes": 107234,
 "minutes": 169,
 "genres": [
 "Biography",
@@ -425,7 +425,7 @@
 "title": "Seven",
 "year": "1995",
 "rating": 8.6,
-"votes": 2086657,
+"votes": 2089195,
 "minutes": 127,
 "genres": [
 "Crime",
@@ -443,7 +443,7 @@
 "title": "The Silence of the Lambs",
 "year": "1991",
 "rating": 8.6,
-"votes": 1772851,
+"votes": 1774479,
 "minutes": 118,
 "genres": [
 "Crime",
@@ -461,7 +461,7 @@
 "title": "Saving Private Ryan",
 "year": "1998",
 "rating": 8.6,
-"votes": 1677963,
+"votes": 1679309,
 "minutes": 169,
 "genres": [
 "Drama",
@@ -478,7 +478,7 @@
 "title": "The Green Mile",
 "year": "1999",
 "rating": 8.6,
-"votes": 1602790,
+"votes": 1604176,
 "minutes": 189,
 "genres": [
 "Crime",
@@ -496,7 +496,7 @@
 "title": "Star Wars: Episode IV - A New Hope",
 "year": "1977",
 "rating": 8.6,
-"votes": 1602440,
+"votes": 1603762,
 "minutes": 121,
 "genres": [
 "Action",
@@ -514,7 +514,7 @@
 "title": "Terminator 2: Judgment Day",
 "year": "1991",
 "rating": 8.6,
-"votes": 1314916,
+"votes": 1316019,
 "minutes": 137,
 "genres": [
 "Action",
@@ -532,7 +532,7 @@
 "title": "One Flew Over the Cuckoo's Nest",
 "year": "1975",
 "rating": 8.6,
-"votes": 1176904,
+"votes": 1177604,
 "minutes": 133,
 "genres": [
 "Drama"
@@ -548,7 +548,7 @@
 "title": "Spirited Away",
 "year": "2001",
 "rating": 8.6,
-"votes": 997528,
+"votes": 998537,
 "minutes": 124,
 "genres": [
 "Adventure",
@@ -566,7 +566,7 @@
 "title": "City of God",
 "year": "2002",
 "rating": 8.6,
-"votes": 890056,
+"votes": 890714,
 "minutes": 130,
 "genres": [
 "Crime",
@@ -583,7 +583,7 @@
 "title": "Life Is Beautiful",
 "year": "1997",
 "rating": 8.6,
-"votes": 830304,
+"votes": 830913,
 "minutes": 116,
 "genres": [
 "Comedy",
@@ -601,7 +601,7 @@
 "title": "It's a Wonderful Life",
 "year": "1946",
 "rating": 8.6,
-"votes": 566894,
+"votes": 570161,
 "minutes": 130,
 "genres": [
 "Drama",
@@ -619,7 +619,7 @@
 "title": "Seven Samurai",
 "year": "1954",
 "rating": 8.6,
-"votes": 408909,
+"votes": 409144,
 "minutes": 207,
 "genres": [
 "Action",
@@ -636,7 +636,7 @@
 "title": "Jai Bhim",
 "year": "2021",
 "rating": 8.6,
-"votes": 237934,
+"votes": 238071,
 "minutes": 164,
 "genres": [
 "Crime",
@@ -653,7 +653,7 @@
 "title": "12th Fail",
 "year": "2023",
 "rating": 8.6,
-"votes": 180946,
+"votes": 181205,
 "minutes": 147,
 "genres": [
 "Biography",
@@ -670,7 +670,7 @@
 "title": "Soorarai Pottru",
 "year": "2020",
 "rating": 8.6,
-"votes": 133801,
+"votes": 133882,
 "minutes": 153,
 "genres": [
 "Drama"
@@ -686,7 +686,7 @@
 "title": "You Can See Everything",
 "year": "2026",
 "rating": 8.6,
-"votes": 97275,
+"votes": 104351,
 "minutes": 174,
 "genres": [
 "Biography",
@@ -704,7 +704,7 @@
 "title": "Harakiri",
 "year": "1962",
 "rating": 8.6,
-"votes": 96387,
+"votes": 96562,
 "minutes": 133,
 "genres": [
 "Drama",
@@ -721,7 +721,7 @@
 "title": "Kill Bill: The Whole Bloody Affair",
 "year": "2004",
 "rating": 8.6,
-"votes": 74210,
+"votes": 75279,
 "minutes": 253,
 "genres": [
 "Action",
@@ -739,7 +739,7 @@
 "title": "Rocketry: The Nambi Effect",
 "year": "2022",
 "rating": 8.6,
-"votes": 63124,
+"votes": 63162,
 "minutes": 157,
 "genres": [
 "Biography",
@@ -756,7 +756,7 @@
 "title": "777 Charlie",
 "year": "2022",
 "rating": 8.6,
-"votes": 49305,
+"votes": 49353,
 "minutes": 164,
 "genres": [
 "Adventure",
@@ -774,7 +774,7 @@
 "title": "Anbe Sivam",
 "year": "2003",
 "rating": 8.6,
-"votes": 28925,
+"votes": 28946,
 "minutes": 160,
 "genres": [
 "Adventure",
@@ -792,7 +792,7 @@
 "title": "Nayakan",
 "year": "1987",
 "rating": 8.6,
-"votes": 28543,
+"votes": 28562,
 "minutes": 145,
 "genres": [
 "Crime",
@@ -809,7 +809,7 @@
 "title": "Django Unchained",
 "year": "2012",
 "rating": 8.5,
-"votes": 1932864,
+"votes": 1934660,
 "minutes": 165,
 "genres": [
 "Drama",
@@ -826,7 +826,7 @@
 "title": "Gladiator",
 "year": "2000",
 "rating": 8.5,
-"votes": 1900768,
+"votes": 1902354,
 "minutes": 155,
 "genres": [
 "Action",
@@ -844,7 +844,7 @@
 "title": "The Prestige",
 "year": "2006",
 "rating": 8.5,
-"votes": 1648864,
+"votes": 1650774,
 "minutes": 130,
 "genres": [
 "Drama",
@@ -862,7 +862,7 @@
 "title": "The Departed",
 "year": "2006",
 "rating": 8.5,
-"votes": 1595849,
+"votes": 1597347,
 "minutes": 151,
 "genres": [
 "Crime",
@@ -880,7 +880,7 @@
 "title": "Back to the Future",
 "year": "1985",
 "rating": 8.5,
-"votes": 1492836,
+"votes": 1494290,
 "minutes": 116,
 "genres": [
 "Adventure",
@@ -898,7 +898,7 @@
 "title": "Léon: The Professional",
 "year": "1994",
 "rating": 8.5,
-"votes": 1377088,
+"votes": 1378051,
 "minutes": 110,
 "genres": [
 "Action",
@@ -916,7 +916,7 @@
 "title": "American History X",
 "year": "1998",
 "rating": 8.5,
-"votes": 1296138,
+"votes": 1296953,
 "minutes": 119,
 "genres": [
 "Crime",
@@ -933,7 +933,7 @@
 "title": "The Lion King",
 "year": "1994",
 "rating": 8.5,
-"votes": 1289512,
+"votes": 1290566,
 "minutes": 88,
 "genres": [
 "Adventure",
@@ -951,7 +951,7 @@
 "title": "The Usual Suspects",
 "year": "1995",
 "rating": 8.5,
-"votes": 1266289,
+"votes": 1267257,
 "minutes": 106,
 "genres": [
 "Crime",
@@ -969,7 +969,7 @@
 "title": "Parasite",
 "year": "2019",
 "rating": 8.5,
-"votes": 1215348,
+"votes": 1217054,
 "minutes": 132,
 "genres": [
 "Drama",
@@ -986,7 +986,7 @@
 "title": "Whiplash",
 "year": "2014",
 "rating": 8.5,
-"votes": 1198740,
+"votes": 1200227,
 "minutes": 106,
 "genres": [
 "Drama",
@@ -1003,7 +1003,7 @@
 "title": "The Intouchables",
 "year": "2011",
 "rating": 8.5,
-"votes": 1052241,
+"votes": 1053110,
 "minutes": 112,
 "genres": [
 "Comedy",
@@ -1020,7 +1020,7 @@
 "title": "The Pianist",
 "year": "2002",
 "rating": 8.5,
-"votes": 1035214,
+"votes": 1036098,
 "minutes": 150,
 "genres": [
 "Biography",
@@ -1038,7 +1038,7 @@
 "title": "Psycho",
 "year": "1960",
 "rating": 8.5,
-"votes": 802297,
+"votes": 802802,
 "minutes": 109,
 "genres": [
 "Drama",
@@ -1056,7 +1056,7 @@
 "title": "Casablanca",
 "year": "1942",
 "rating": 8.5,
-"votes": 665996,
+"votes": 666453,
 "minutes": 102,
 "genres": [
 "Drama",
@@ -1074,7 +1074,7 @@
 "title": "Spider-Man: Across the Spider-Verse",
 "year": "2023",
 "rating": 8.5,
-"votes": 567750,
+"votes": 569451,
 "minutes": 140,
 "genres": [
 "Action",
@@ -1092,7 +1092,7 @@
 "title": "Grave of the Fireflies",
 "year": "1988",
 "rating": 8.5,
-"votes": 403915,
+"votes": 404545,
 "minutes": 88,
 "genres": [
 "Animation",
@@ -1110,7 +1110,7 @@
 "title": "Once Upon a Time in the West",
 "year": "1968",
 "rating": 8.5,
-"votes": 390314,
+"votes": 390615,
 "minutes": 145,
 "genres": [
 "Drama",
@@ -1127,7 +1127,7 @@
 "title": "Cinema Paradiso",
 "year": "1988",
 "rating": 8.5,
-"votes": 324039,
+"votes": 324311,
 "minutes": 174,
 "genres": [
 "Drama",
@@ -1144,7 +1144,7 @@
 "title": "Modern Times",
 "year": "1936",
 "rating": 8.5,
-"votes": 289855,
+"votes": 290025,
 "minutes": 87,
 "genres": [
 "Comedy",
@@ -1162,7 +1162,7 @@
 "title": "City Lights",
 "year": "1931",
 "rating": 8.5,
-"votes": 219743,
+"votes": 219857,
 "minutes": 87,
 "genres": [
 "Comedy",
@@ -1180,7 +1180,7 @@
 "title": "Sita Ramam",
 "year": "2022",
 "rating": 8.5,
-"votes": 87117,
+"votes": 87245,
 "minutes": 163,
 "genres": [
 "Action",
@@ -1198,7 +1198,7 @@
 "title": "20 Days in Mariupol",
 "year": "2023",
 "rating": 8.5,
-"votes": 66349,
+"votes": 66387,
 "minutes": 97,
 "genres": [
 "Documentary",
@@ -1215,7 +1215,7 @@
 "title": "Mahavatar Narsimha",
 "year": "2024",
 "rating": 8.5,
-"votes": 49568,
+"votes": 49613,
 "minutes": 130,
 "genres": [
 "Action",
@@ -1233,7 +1233,7 @@
 "title": "Dear Zachary: A Letter to a Son About His Father",
 "year": "2008",
 "rating": 8.5,
-"votes": 47524,
+"votes": 47578,
 "minutes": 95,
 "genres": [
 "Biography",
@@ -1251,7 +1251,7 @@
 "title": "Baraka",
 "year": "1992",
 "rating": 8.5,
-"votes": 43796,
+"votes": 43822,
 "minutes": 96,
 "genres": [
 "Documentary"
@@ -1267,7 +1267,7 @@
 "title": "Jersey",
 "year": "2019",
 "rating": 8.5,
-"votes": 31116,
+"votes": 31183,
 "minutes": 157,
 "genres": [
 "Drama",
@@ -1284,7 +1284,7 @@
 "title": "Meiyazhagan",
 "year": "2024",
 "rating": 8.5,
-"votes": 25570,
+"votes": 25671,
 "minutes": 177,
 "genres": [
 "Drama",
@@ -1301,7 +1301,7 @@
 "title": "The Dark Knight Rises",
 "year": "2012",
 "rating": 8.4,
-"votes": 2045030,
+"votes": 2046992,
 "minutes": 164,
 "genres": [
 "Action",
@@ -1319,7 +1319,7 @@
 "title": "Inglourious Basterds",
 "year": "2009",
 "rating": 8.4,
-"votes": 1836853,
+"votes": 1838692,
 "minutes": 153,
 "genres": [
 "Drama",
@@ -1336,7 +1336,7 @@
 "title": "Avengers: Endgame",
 "year": "2019",
 "rating": 8.4,
-"votes": 1522929,
+"votes": 1529802,
 "minutes": 186,
 "genres": [
 "Action",
@@ -1344,17 +1344,17 @@
 "Sci-Fi"
 ],
 "rank": 77,
-"title_ar": null,
-"about": "المنتقمون: نهاية اللعبة – إعادة الإصدار هوإعادة إصدار عام ٢٠٢٦ لفيلم المنتقمون: نهاية اللعبة وهوفيلم أمريكي من أفلام الأبطال الخارقين صدر عام ٢٠١٩، من إنتاج استوديوهات مارفل وتوزيع استوديوهات والت ديزني للأفلام السينمائية. وكان الفلم قد أعيد طرحه للمرة الأولى في يونيو٢٠١٩ خلال فترة عرضه السينمائي الأصلي.",
+"title_ar": "المنتقمون: نهاية اللعبة",
+"about": "المنتقمون: نهاية اللعبة فلم أبطال خارقين أمريكي صدر عام 2019، يستند إلى فريق المنتقمين من قصص مارفل المصوّرة. أنتجته استوديوهات مارفل ووزّعته والت ديزني ستوديوز موشن بيكتشرز، ويُعدّ تكملة مباشرة لفلم المنتقمون: الحرب اللانهائية، والإصدار الثاني والعشرين ضمن عالم مارفل السينمائي.",
 "about_lang": "ar",
-"poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Joe_Russo_%26_Anthony_Russo_by_Gage_Skidmore.jpg/330px-Joe_Russo_%26_Anthony_Russo_by_Gage_Skidmore.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+"poster": null
 },
 {
 "imdb": "tt0209144",
 "title": "Memento",
 "year": "2000",
 "rating": 8.4,
-"votes": 1471752,
+"votes": 1472907,
 "minutes": 113,
 "genres": [
 "Mystery",
@@ -1371,7 +1371,7 @@
 "title": "Avengers: Infinity War",
 "year": "2018",
 "rating": 8.4,
-"votes": 1436464,
+"votes": 1442720,
 "minutes": 149,
 "genres": [
 "Action",
@@ -1389,7 +1389,7 @@
 "title": "WALL·E",
 "year": "2008",
 "rating": 8.4,
-"votes": 1354269,
+"votes": 1355439,
 "minutes": 98,
 "genres": [
 "Adventure",
@@ -1407,7 +1407,7 @@
 "title": "Good Will Hunting",
 "year": "1997",
 "rating": 8.4,
-"votes": 1259386,
+"votes": 1260868,
 "minutes": 126,
 "genres": [
 "Drama",
@@ -1424,7 +1424,7 @@
 "title": "The Shining",
 "year": "1980",
 "rating": 8.4,
-"votes": 1258415,
+"votes": 1259404,
 "minutes": 146,
 "genres": [
 "Drama",
@@ -1441,7 +1441,7 @@
 "title": "Raiders of the Lost Ark",
 "year": "1981",
 "rating": 8.4,
-"votes": 1128335,
+"votes": 1129078,
 "minutes": 115,
 "genres": [
 "Adventure"
@@ -1457,7 +1457,7 @@
 "title": "Alien",
 "year": "1979",
 "rating": 8.4,
-"votes": 1086467,
+"votes": 1087217,
 "minutes": 117,
 "genres": [
 "Horror",
@@ -1474,7 +1474,7 @@
 "title": "Aliens",
 "year": "1986",
 "rating": 8.4,
-"votes": 854743,
+"votes": 855325,
 "minutes": 137,
 "genres": [
 "Action",
@@ -1488,38 +1488,38 @@
 "poster": null
 },
 {
-"imdb": "tt4633694",
-"title": "Spider-Man: Into the Spider-Verse",
-"year": "2018",
-"rating": 8.4,
-"votes": 829763,
-"minutes": 117,
-"genres": [
-"Action",
-"Adventure",
-"Animation"
-],
-"rank": 86,
-"title_ar": "سبايدر-مان: داخل عالم العنكبوت",
-"about": "الرجل العنكبوت: داخل عالم العنكبوت هو فلم رسوم متحركة أمريكي خارق أُصدر عام 2018، يستند إلى شخصية مايلز موراليس / سبايدرمان من قصص مارفل المصورة.",
-"about_lang": "ar",
-"poster": null
-},
-{
 "imdb": "tt15239678",
 "title": "Dune: Part Two",
 "year": "2024",
 "rating": 8.4,
-"votes": 825300,
+"votes": 837200,
 "minutes": 166,
 "genres": [
 "Action",
 "Adventure",
 "Drama"
 ],
-"rank": 87,
+"rank": 86,
 "title_ar": "كثيب: الجزء الثاني",
 "about": "كثيب: الجزء الثاني فلم أوبرا فضاء أمريكي ملحمي صدر عام 2024، أخرجه دوني فيلنوف وشارك في كتابة السيناريو مع جون سبايتس، ويستند إلى رواية كثيب الصادرة عام 1965 للكاتب فرانك هربرت. يُعد تكملة لفلم كثيب، والجزء الثاني من اقتباس الرواية المؤلف من جزأين، وثاني أفلام ثلاثية كثيب التي أخرجها فيلنوف.",
+"about_lang": "ar",
+"poster": null
+},
+{
+"imdb": "tt4633694",
+"title": "Spider-Man: Into the Spider-Verse",
+"year": "2018",
+"rating": 8.4,
+"votes": 831333,
+"minutes": 117,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"rank": 87,
+"title_ar": "سبايدر-مان: داخل عالم العنكبوت",
+"about": "الرجل العنكبوت: داخل عالم العنكبوت هو فلم رسوم متحركة أمريكي خارق أُصدر عام 2018، يستند إلى شخصية مايلز موراليس / سبايدرمان من قصص مارفل المصورة.",
 "about_lang": "ar",
 "poster": null
 },
@@ -1528,7 +1528,7 @@
 "title": "Apocalypse Now",
 "year": "1979",
 "rating": 8.4,
-"votes": 784229,
+"votes": 784792,
 "minutes": 147,
 "genres": [
 "Drama",
@@ -1536,17 +1536,17 @@
 "War"
 ],
 "rank": 88,
-"title_ar": "القيامة الآن",
-"about": "القيامة الآن هو فيلم حربي أمريكي صدر عام 1979، وتدور أحداثه خلال حرب فيتنام. يروي الفيلم حكاية بنجامين إل. ويلارد النقيب في الجيش الأمريكي الذي يُرسل في مهمة خاصة إلى الأدغال ليغتال العقيد في القوات الخاصة للجيش الأمريكي والتر أي. كرتز الذي ادُعي أنه مجنون. يعرض الفيلم رحلة إلى ظلمة النفس البشرية.",
-"about_lang": "ar",
-"poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Apocalypse_Now_logo.svg/330px-Apocalypse_Now_logo.svg.png?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+"title_ar": null,
+"about": "Apocalypse Now Redux is a 2001 American extended version of Francis Ford Coppola's 1979 film Apocalypse Now. Coppola, along with editor and longtime collaborator Walter Murch, added 49 minutes of material that had been removed from the initial theatrical release. It is a significant re-edit of the original version.",
+"about_lang": "en",
+"poster": null
 },
 {
 "imdb": "tt2380307",
 "title": "Coco",
 "year": "2017",
 "rating": 8.4,
-"votes": 739133,
+"votes": 740192,
 "minutes": 105,
 "genres": [
 "Adventure",
@@ -1564,7 +1564,7 @@
 "title": "The Kashmir Files",
 "year": "2022",
 "rating": 8.4,
-"votes": 580574,
+"votes": 580652,
 "minutes": 170,
 "genres": [
 "Drama"
@@ -1580,7 +1580,7 @@
 "title": "Rear Window",
 "year": "1954",
 "rating": 8.4,
-"votes": 578421,
+"votes": 578760,
 "minutes": 112,
 "genres": [
 "Drama",
@@ -1598,7 +1598,7 @@
 "title": "3 Idiots",
 "year": "2009",
 "rating": 8.4,
-"votes": 494411,
+"votes": 494840,
 "minutes": 170,
 "genres": [
 "Comedy",
@@ -1615,7 +1615,7 @@
 "title": "Amadeus",
 "year": "1984",
 "rating": 8.4,
-"votes": 477321,
+"votes": 477657,
 "minutes": 180,
 "genres": [
 "Biography",
@@ -1633,7 +1633,7 @@
 "title": "The Lives of Others",
 "year": "2006",
 "rating": 8.4,
-"votes": 450100,
+"votes": 450369,
 "minutes": 137,
 "genres": [
 "Drama",
@@ -1651,7 +1651,7 @@
 "title": "Your Name.",
 "year": "2016",
 "rating": 8.4,
-"votes": 413052,
+"votes": 413757,
 "minutes": 106,
 "genres": [
 "Animation",
@@ -1669,7 +1669,7 @@
 "title": "Sunset Boulevard",
 "year": "1950",
 "rating": 8.4,
-"votes": 265831,
+"votes": 265976,
 "minutes": 110,
 "genres": [
 "Drama",
@@ -1686,7 +1686,7 @@
 "title": "The Great Dictator",
 "year": "1940",
 "rating": 8.4,
-"votes": 261965,
+"votes": 262100,
 "minutes": 125,
 "genres": [
 "Comedy",
@@ -1704,7 +1704,7 @@
 "title": "Paths of Glory",
 "year": "1957",
 "rating": 8.4,
-"votes": 244984,
+"votes": 245222,
 "minutes": 88,
 "genres": [
 "Drama",
@@ -1721,7 +1721,7 @@
 "title": "Witness for the Prosecution",
 "year": "1957",
 "rating": 8.4,
-"votes": 166647,
+"votes": 166781,
 "minutes": 116,
 "genres": [
 "Crime",
@@ -1739,7 +1739,7 @@
 "title": "Capernaum",
 "year": "2018",
 "rating": 8.4,
-"votes": 128771,
+"votes": 128915,
 "minutes": 126,
 "genres": [
 "Drama"
@@ -1755,7 +1755,7 @@
 "title": "Senna",
 "year": "2010",
 "rating": 8.4,
-"votes": 84864,
+"votes": 84907,
 "minutes": 106,
 "genres": [
 "Biography",
@@ -1773,7 +1773,7 @@
 "title": "High and Low",
 "year": "1963",
 "rating": 8.4,
-"votes": 75003,
+"votes": 75112,
 "minutes": 143,
 "genres": [
 "Crime",
@@ -1791,7 +1791,7 @@
 "title": "Kaithi",
 "year": "2019",
 "rating": 8.4,
-"votes": 53794,
+"votes": 53869,
 "minutes": 145,
 "genres": [
 "Action",
@@ -1809,7 +1809,7 @@
 "title": "The Cove",
 "year": "2009",
 "rating": 8.4,
-"votes": 53059,
+"votes": 53070,
 "minutes": 92,
 "genres": [
 "Biography",
@@ -1827,7 +1827,7 @@
 "title": "Drishyam",
 "year": "2013",
 "rating": 8.4,
-"votes": 50374,
+"votes": 50413,
 "minutes": 160,
 "genres": [
 "Crime",
@@ -1845,7 +1845,7 @@
 "title": "96",
 "year": "2018",
 "rating": 8.4,
-"votes": 47469,
+"votes": 47541,
 "minutes": 158,
 "genres": [
 "Drama",
@@ -1858,36 +1858,18 @@
 "poster": null
 },
 {
-"imdb": "tt2056785",
-"title": "Wildwood",
-"year": "2026",
-"rating": 8.4,
-"votes": 47350,
-"minutes": 130,
-"genres": [
-"Adventure",
-"Animation",
-"Fantasy"
-],
-"rank": 107,
-"title_ar": "وايلدوود",
-"about": "وايلدوود فلم رسوم متحركة فنتازي أمريكي صدر عام 2026. أخرجه وأنتجه ترافيس نايت، وكتب كريس باتلر سيناريوه عن رواية وايلدوود لكولن ميلوي وكارسون إليس.",
-"about_lang": "ar",
-"poster": null
-},
-{
 "imdb": "tt12361178",
 "title": "Drishyam 2",
 "year": "2021",
 "rating": 8.4,
-"votes": 46625,
+"votes": 46655,
 "minutes": 152,
 "genres": [
 "Crime",
 "Drama",
 "Mystery"
 ],
-"rank": 108,
+"rank": 107,
 "title_ar": null,
 "about": "Drishyam 2: The Resumption  is a 2021 Indian Malayalam-language crime drama film written and directed by Jeethu Joseph. It was produced by Antony Perumbavoor under the banner of Aashirvad Cinemas.",
 "about_lang": "en",
@@ -1898,13 +1880,13 @@
 "title": "Samsara",
 "year": "2011",
 "rating": 8.4,
-"votes": 40517,
+"votes": 40539,
 "minutes": 102,
 "genres": [
 "Documentary",
 "Music"
 ],
-"rank": 109,
+"rank": 108,
 "title_ar": null,
 "about": "Samsara is a 2011 American non-narrative documentary film of international imagery directed by Ron Fricke and produced by Mark Magidson, who also collaborated on Baraka, a film of a similar vein, and Chronos.",
 "about_lang": "en",
@@ -1915,13 +1897,13 @@
 "title": "Asuran",
 "year": "2019",
 "rating": 8.4,
-"votes": 38222,
+"votes": 38264,
 "minutes": 141,
 "genres": [
 "Action",
 "Drama"
 ],
-"rank": 110,
+"rank": 109,
 "title_ar": null,
 "about": "Asuran is a 2019 Indian Tamil-language period  action drama film directed by Vetrimaaran and produced by Kalaipuli S. Thanu. It is based on the novel Vekkai by Poomani. The film stars Dhanush, along with Manju Warrier, Ken Karunas, and Teejay Arunasalam. G. V. Prakash Kumar composed the film's music.",
 "about_lang": "en",
@@ -1932,14 +1914,14 @@
 "title": "Demon Slayer: Kimetsu no Yaiba - Tsuzumi Mansion Arc",
 "year": "2021",
 "rating": 8.4,
-"votes": 37435,
+"votes": 37480,
 "minutes": 87,
 "genres": [
 "Action",
 "Animation",
 "Fantasy"
 ],
-"rank": 111,
+"rank": 110,
 "title_ar": null,
 "about": "",
 "about_lang": null,
@@ -1950,14 +1932,14 @@
 "title": "Sarpatta Parambarai",
 "year": "2021",
 "rating": 8.4,
-"votes": 29346,
+"votes": 29358,
 "minutes": 173,
 "genres": [
 "Action",
 "Drama",
 "Sport"
 ],
-"rank": 112,
+"rank": 111,
 "title_ar": null,
 "about": "Sarpatta Parambarai is a 2021 Indian Tamil-language sports action drama film directed by Pa. Ranjith. It was produced by him under Neelam Productions and by Shanmugam Dhakshanaraj of K9 Studios. The film stars Arya, John Kokken, Shabeer Kallarakkal, Dushara Vijayan, Pasupathy, Anupama Kumar and Sanchana Natarajan.",
 "about_lang": "en",
@@ -1968,13 +1950,13 @@
 "title": "The Best of Youth",
 "year": "2003",
 "rating": 8.4,
-"votes": 29264,
+"votes": 29305,
 "minutes": 374,
 "genres": [
 "Drama",
 "Romance"
 ],
-"rank": 113,
+"rank": 112,
 "title_ar": "أفضل ما في الشباب",
 "about": "ذا بيست أوف يوث، هو فلم إيطالي من إخراج ماركو توليو جيوردانا. خُطط لأن يكون مسلسلاً صغيراً من أربعة أجزاء في بادئ الأمر، ثمّ عُرض في مهرجان كان السينمائي لعام 2003 وفاز بجائزة نظرة ما. أُطلق بنسخة تجارية في إيطاليا على شكل فلم مكوّن من جزأين، يتألف كل جزء منه من ثلاث ساعات؛ إذ أزيل منه 40 دقيقة.",
 "about_lang": "ar",
@@ -1985,13 +1967,13 @@
 "title": "Woman in the Dunes",
 "year": "1964",
 "rating": 8.4,
-"votes": 27479,
+"votes": 27553,
 "minutes": 147,
 "genres": [
 "Drama",
 "Thriller"
 ],
-"rank": 114,
+"rank": 113,
 "title_ar": "امرأة في الكثبان",
 "about": "امرأة في الكثبان هو فيلم دراما ياباني صدر عام 1964 من إخراج هيروشي تيشيغاهارا، مستوحى من رواية تحمل نفس الاسم للكاتب كوبو آبي الذي ألف السيناريو بنفسه، الفيلم من بطولة إيجي أوكادا، ووكيوكو كيشيدا. حاز الفيلم على جائزة لجنة التحكيم الخاصة في مهرجان كان السينمائي.",
 "about_lang": "ar",
@@ -2002,14 +1984,14 @@
 "title": "Anniyan",
 "year": "2005",
 "rating": 8.4,
-"votes": 27443,
+"votes": 27486,
 "minutes": 181,
 "genres": [
 "Action",
 "Crime",
 "Drama"
 ],
-"rank": 115,
+"rank": 114,
 "title_ar": "أننيان",
 "about": "أننيان هو فيلم أكشن نفسي هندي بلغة التاميل لعام 2005 من تأليف وإخراج س. شانكار وإنتاج رافيشاندران من أفلام آسكار. تركز الحبكة على كل رجل يشعر بخيبة أمل ويؤدي إحباطه مما يراه زيادة اللامبالاة الاجتماعية والإهمال العام إلى انقسام في الشخصية يحاول تصحيح النظام.",
 "about_lang": "ar",
@@ -2020,14 +2002,14 @@
 "title": "Black Friday",
 "year": "2004",
 "rating": 8.4,
-"votes": 26817,
+"votes": 26831,
 "minutes": 143,
 "genres": [
 "Action",
 "Crime",
 "Drama"
 ],
-"rank": 116,
+"rank": 115,
 "title_ar": null,
 "about": "Black Friday is a 2004 Indian Hindi-language crime drama film written and directed by Anurag Kashyap. Based on Black Friday: The True Story of the Bombay Bomb Blasts, a book by Hussain Zaidi about the 1993 Bombay bombings, it chronicles the events that led to the blasts and the subsequent police investigation.",
 "about_lang": "en",
@@ -2038,14 +2020,14 @@
 "title": "The Salt of the Earth",
 "year": "2014",
 "rating": 8.4,
-"votes": 25702,
+"votes": 25722,
 "minutes": 110,
 "genres": [
 "Biography",
 "Documentary",
 "History"
 ],
-"rank": 117,
+"rank": 116,
 "title_ar": null,
 "about": "The Salt of the Earth is a 2014 internationally co-produced biographical documentary film directed by Wim Wenders and Juliano Ribeiro Salgado. It portrays the works of Salgado's father, the Brazilian photographer Sebastião Salgado.",
 "about_lang": "en",
@@ -2056,14 +2038,14 @@
 "title": "Vada Chennai",
 "year": "2018",
 "rating": 8.4,
-"votes": 25277,
+"votes": 25317,
 "minutes": 164,
 "genres": [
 "Action",
 "Crime",
 "Drama"
 ],
-"rank": 118,
+"rank": 117,
 "title_ar": null,
 "about": "Vada Chennai is a 2018 Indian Tamil-language crime drama film written and directed by Vetrimaaran. Produced by Lyca Productions, Wunderbar Films and Grass Root Film Company, the film stars Dhanush as Anbu, a skilled carrom player who becomes a reluctant participant in a gang war between two rival gangsters.",
 "about_lang": "en",
@@ -2074,13 +2056,13 @@
 "title": "Joker",
 "year": "2019",
 "rating": 8.3,
-"votes": 1743209,
+"votes": 1744999,
 "minutes": 122,
 "genres": [
 "Drama",
 "Thriller"
 ],
-"rank": 119,
+"rank": 118,
 "title_ar": "جوكر",
 "about": "جوكر هو فيلم إثارة نفسية أمريكي صدر سنة 2019 من إخراج وإنتاج تود فيليبس، والذي شارك في كتابة السيناريو مع سكوت سيلفر. الفيلم، والذي يستند إلى شخصية دي سي كومكس بنفس الاسم، قام ببطولته خواكين فينيكس في دور الجوكر.",
 "about_lang": "ar",
@@ -2091,12 +2073,12 @@
 "title": "American Beauty",
 "year": "1999",
 "rating": 8.3,
-"votes": 1295113,
+"votes": 1295704,
 "minutes": 122,
 "genres": [
 "Drama"
 ],
-"rank": 120,
+"rank": 119,
 "title_ar": "جمال أمريكي",
 "about": "الجمال الأمريكي هو فيلم درامي كوميديا سوداء أمريكي صدر 1999 كتبه آلان بول وأخرجه سام مينديز في أول فيلم روائي طويل له. يلعب كيفن سبيسي دور ليستر بيرنهام، وهو مدير تنفيذي للإعلانات يعاني من أزمة منتصف العمر ويصبح مفتونًا بصديقة ابنته المراهقة، التي تلعب دورها مينا سوفاري.",
 "about_lang": "ar",
@@ -2107,14 +2089,14 @@
 "title": "Up",
 "year": "2009",
 "rating": 8.3,
-"votes": 1267407,
+"votes": 1268548,
 "minutes": 96,
 "genres": [
 "Adventure",
 "Animation",
 "Comedy"
 ],
-"rank": 121,
+"rank": 120,
 "title_ar": "فوق",
 "about": "فوق هو فلم مغامرات كوميدي-درامي أمريكي مُحرك حاسوبياً صدر عام 2009. انتجته شركة بيكسار انيميشن ستوديوز وأُصدر بواسطة شركة والت ديزني بيكتشرز.",
 "about_lang": "ar",
@@ -2125,14 +2107,14 @@
 "title": "Star Wars: Episode VI - Return of the Jedi",
 "year": "1983",
 "rating": 8.3,
-"votes": 1233092,
+"votes": 1234098,
 "minutes": 131,
 "genres": [
 "Action",
 "Adventure",
 "Fantasy"
 ],
-"rank": 122,
+"rank": 121,
 "title_ar": "حرب النجوم الجزء السادس: عودة الجيداي",
 "about": "حرب النجوم الجزء السادس: عودة الجيداي هو فيلم صدر عام 1983 للمخرج ريتشارد ماركاند وكتبه جورج لوكاس ولورانس كازدان. وهو الفيلم الثالث الذي يصدر في حرب النجوم والسادس من حيث التسلسل الزمني الداخلي. وهو أيضا أول فيلم يستخدم فيه تكنولوجيا THX.",
 "about_lang": "ar",
@@ -2143,14 +2125,14 @@
 "title": "Toy Story",
 "year": "1995",
 "rating": 8.3,
-"votes": 1211083,
+"votes": 1212226,
 "minutes": 81,
 "genres": [
 "Adventure",
 "Animation",
 "Comedy"
 ],
-"rank": 123,
+"rank": 122,
 "title_ar": "حكاية لعبة",
 "about": "حكاية لعبة هو فلم رسوم متحركة من تصميم شركة بيكسار ومن إنتاج شركة والت ديزني عام 1995.ويعتبر فلم حكاية لعبة أول فلم متكامل صنع بأكمله باستخدام الحاسوب.",
 "about_lang": "ar",
@@ -2161,14 +2143,14 @@
 "title": "Eternal Sunshine of the Spotless Mind",
 "year": "2004",
 "rating": 8.3,
-"votes": 1206077,
+"votes": 1206955,
 "minutes": 108,
 "genres": [
 "Drama",
 "Romance",
 "Sci-Fi"
 ],
-"rank": 124,
+"rank": 123,
 "title_ar": "إشراقة أبدية لعقل نظيف",
 "about": "الإشراقة الأبدية للعقل الطاهر فيلم خيال علمي رومانسي إنتاج 2004 للمخرج الفرنسي ميتشل غوندري ومن بطولة جيم كاري وكيت وينسليت، الفيلم حاصل على جائزة الأوسكار 2005 لأفضل نص سينمائي، كما رُشحت وينسليت لجائزة أفضل ممثلة. يستخدم الفيلم عناصر الإثارة النفسية والسرد غير الخطي لاستكشاف طبيعة الذاكرة والحب الرومانسي.",
 "about_lang": "ar",
@@ -2179,13 +2161,13 @@
 "title": "Braveheart",
 "year": "1995",
 "rating": 8.3,
-"votes": 1179697,
+"votes": 1180363,
 "minutes": 178,
 "genres": [
 "Drama",
 "War"
 ],
-"rank": 125,
+"rank": 124,
 "title_ar": "قلب شجاع",
 "about": "القلب الشجاع أو بريف هارتهو فلم أمريكي أصدر في 1995، وهو يصور ملحمة وليام والاس الذي قاد المقاومة ضد الإنجليز المحتلين لاسكتلندا إبان حروب استقلال اسكتلندا، قام ميل جيبسون بتأدية دور البطولة وإنتاج وإخراج الفيلم، حصل الفيلم على العديد من جوائز الأوسكار بجميع الفئات، حصل على جائزة الأوسكار لأفضل فيلم، ولفئة أفضل إخراج، ولفئة أفضل مونتاج صوتي، ولفئة أفضل تصوير سينمائي، ولفئة أفضل مكياج وتصفيف شعر.",
 "about_lang": "ar",
@@ -2196,13 +2178,13 @@
 "title": "Scarface",
 "year": "1983",
 "rating": 8.3,
-"votes": 1046350,
+"votes": 1047387,
 "minutes": 170,
 "genres": [
 "Crime",
 "Drama"
 ],
-"rank": 126,
+"rank": 125,
 "title_ar": "الوجه ذو الندبة",
 "about": "الوجه ذو الندبة افضل فيلم أمريكي أُنتج في 1983، أخرجه براين دي بالما، وكتبه أوليفر ستون، وقام ببطولته آل باتشينو في دور طوني مونتانا وميشيل فايفر يتكلم الفيلم عن اللاجئ الكوبي ومهرب الكوكايين الخيالي. الفيلم مبني بتصرف كبير على سيرة آل كابوني المتخيلة في الفيلم بنفس الاسم الذي صدر في 1932 من بطولة بول ميوني.",
 "about_lang": "ar",
@@ -2213,14 +2195,14 @@
 "title": "Toy Story 3",
 "year": "2010",
 "rating": 8.3,
-"votes": 999559,
+"votes": 1000443,
 "minutes": 103,
 "genres": [
 "Adventure",
 "Animation",
 "Comedy"
 ],
-"rank": 127,
+"rank": 126,
 "title_ar": "حكاية لعبة 3",
 "about": "حكاية لعبة 3 هو فيلم كوميدي أمريكي للرسوم المتحركة بالحاسوب أُنتِج عام 2010 بواسطة بيكسار لصالح أفلام والت ديزني. وهو الدفعة الثالثة في امتياز حكاية لعبة، والتكملة لـ حكاية لعبة 2.",
 "about_lang": "ar",
@@ -2231,12 +2213,12 @@
 "title": "Requiem for a Dream",
 "year": "2000",
 "rating": 8.3,
-"votes": 992718,
+"votes": 993390,
 "minutes": 102,
 "genres": [
 "Drama"
 ],
-"rank": 128,
+"rank": 127,
 "title_ar": "مرثية حلم",
 "about": "مرثيّةُ حُلم أو صلاة لراحة حلم هو فيلمٌ نفسيّ دراميّ أمريكي صَدَر في عام 2000، وَهْوَ من إخراج دارن أرونوفسكي وبطولة إلين بورستين وجاريد ليتو وجينيفر كونيلي ومارلون واينز. مأخوذ عن روايةٍ تَحِملُ نفس الاسم للكاتب هيوبرت سيلبي الذي شاركَ أيضاً في كتابةِ النصِّ مع أرونوفسكي.",
 "about_lang": "ar",
@@ -2247,14 +2229,14 @@
 "title": "Heat",
 "year": "1995",
 "rating": 8.3,
-"votes": 828770,
+"votes": 829899,
 "minutes": 170,
 "genres": [
 "Action",
 "Crime",
 "Drama"
 ],
-"rank": 129,
+"rank": 128,
 "title_ar": "حرارة",
 "about": "حرارة هو فيلم جريمة أمريكي صدر في 1995 من تأليف وإخراج مايكل مان وبطولة روبرت دي نيرو وآل باتشينو.",
 "about_lang": "ar",
@@ -2265,13 +2247,13 @@
 "title": "2001: A Space Odyssey",
 "year": "1968",
 "rating": 8.3,
-"votes": 799804,
+"votes": 800410,
 "minutes": 149,
 "genres": [
 "Adventure",
 "Sci-Fi"
 ],
-"rank": 130,
+"rank": 129,
 "title_ar": "2001: أوديسة الفضاء",
 "about": "2001: أوديسة الفضاء هو فيلم خيال علمي من إنتاج أمريكي - بريطاني صدر عام 1968، أنتجه وأخرجه ستانلي كوبريك والذي شارك في كتابة السيناريو إلى جانب آرثر سي كلارك، وقد استوحيت قصة الفيلم جزئيًا من قصة كلارك القصيرة «الحارس». كتب كلارك القصة بالتزامن مع الرواية 2001: أوديسة الفضاء التي صدرت بعد فترة وجيزة من صدور الفيلم.",
 "about_lang": "ar",
@@ -2282,14 +2264,14 @@
 "title": "Oldboy",
 "year": "2003",
 "rating": 8.3,
-"votes": 741886,
+"votes": 742706,
 "minutes": 120,
 "genres": [
 "Action",
 "Drama",
 "Mystery"
 ],
-"rank": 131,
+"rank": 130,
 "title_ar": "الفتى العجوز",
 "about": "الفتى العجوز فيلم غموض أثارة نوار-جديد كوري جنوبي من إخراج بارك تشان ووك. مقتبس من مانغا يابانية تحمل نفس الاسم. وهو ثاني فيلم في ثلاثية الانتقام.",
 "about_lang": "ar",
@@ -2300,16 +2282,16 @@
 "title": "The Odyssey",
 "year": "2026",
 "rating": 8.3,
-"votes": 634725,
+"votes": 647741,
 "minutes": 173,
 "genres": [
 "Action",
 "Adventure",
 "Drama"
 ],
-"rank": 132,
+"rank": 131,
 "title_ar": "الأوديسة",
-"about": "الأوديسة هو فلم فنتازيا وحركة ملحمي صدر عام 2026، كتبه وأخرجه كريستوفر نولان، وشارك في إنتاجه مع زوجته إيما توماس من خلال شركة سينكوبي.",
+"about": "الأوديسة فلم فنتازيا وحركة ملحمي صدر عام 2026، كتبه وأخرجه كريستوفر نولان، وشارك في إنتاجه مع زوجته إيما توماس من خلال شركة سينكوبي.",
 "about_lang": "ar",
 "poster": null
 },
@@ -2318,13 +2300,13 @@
 "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
 "year": "1964",
 "rating": 8.3,
-"votes": 558341,
+"votes": 558633,
 "minutes": 95,
 "genres": [
 "Comedy",
 "War"
 ],
-"rank": 133,
+"rank": 132,
 "title_ar": "دكتور سترينجلوف",
 "about": "دكتور سترينجلوف هو فيلم كوميدي تم إنتاجه في المملكة المتحدة والولايات المتحدة وصدر في سنة 1964. الفيلم من إخراج ستانلي كوبريك.",
 "about_lang": "ar",
@@ -2335,14 +2317,14 @@
 "title": "Princess Mononoke",
 "year": "1997",
 "rating": 8.3,
-"votes": 496402,
+"votes": 496861,
 "minutes": 133,
 "genres": [
 "Adventure",
 "Animation",
 "Fantasy"
 ],
-"rank": 134,
+"rank": 133,
 "title_ar": "الأميرة مونونوكي",
 "about": "الأميرة مونونوكي فيلم أنمي ياباني من إخراج هاياو ميازاكي ومن إنتاج استوديو غيبلي صدر بتاريخ 12 يوليو 1997 في اليابان، وبتاريخ 29 أكتوبر 1999 في الولايات المتحدة. حصل على المركز السادس في قائمة أفضل عشرة أفلام لعام 1999 التي وضعها الناقد السينمائي روجر إيبرت.",
 "about_lang": "ar",
@@ -2353,12 +2335,12 @@
 "title": "The Hunt",
 "year": "2012",
 "rating": 8.3,
-"votes": 425106,
+"votes": 425657,
 "minutes": 115,
 "genres": [
 "Drama"
 ],
-"rank": 135,
+"rank": 134,
 "title_ar": "الصيد",
 "about": "الصيد هو فيلم درامي دنماركي أُصدر في 2012. من إخراج توماس فنتربيرغ وبطولة مادس ميكلسن. تدور أحداث القصة في قرية دنماركية صغيرة خلال فترة عيد الميلاد حول رجل يصبح هدفاً لهستيريا جماعية بعد أن تم اتهامه ظلماً بالتحرش جنسياً بطفلة صغيرة.",
 "about_lang": "ar",
@@ -2369,31 +2351,31 @@
 "title": "Once Upon a Time in America",
 "year": "1984",
 "rating": 8.3,
-"votes": 415473,
+"votes": 415762,
 "minutes": 229,
 "genres": [
 "Crime",
 "Drama"
 ],
-"rank": 136,
+"rank": 135,
 "title_ar": "حدث ذات مرة في أمريكا",
-"about": "حدث ذات مرة في أمريكا فلم أمريكي هو الأخير من إخراج سرجيو ليون من بطولة روبرت دي نيرو عام 1984 إضافة لجيمس وودز كشاب غيتو يهودي نشأ في عالم نيويورك سيتي للجريمة المنظمة، ويكشف الفلم موضوع صداقات الطفولة والحب والشهوة والجشع والخيانة والخسارة، والعلاقات المقطوعة، وظهور عصابات في المجتمع الأميركي.",
+"about": "حدث ذات مرة في أمريكا () هو فيلم جريمة ودراما ملحمي صدر عام 1984 من إخراج سرجيو ليوني، وبطولة روبرت دي نيرو وجيمس وودز.",
 "about_lang": "ar",
-"poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/C%27era_una_volta_in_America.png/330px-C%27era_una_volta_in_America.png?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+"poster": null
 },
 {
 "imdb": "tt0056172",
 "title": "Lawrence of Arabia",
 "year": "1962",
 "rating": 8.3,
-"votes": 349661,
+"votes": 350026,
 "minutes": 227,
 "genres": [
 "Adventure",
 "Biography",
 "Drama"
 ],
-"rank": 137,
+"rank": 136,
 "title_ar": "لورنس العرب",
 "about": "لورنس العرب هو فلم دراما تاريخي ملحمي بريطاني صدر سنة 1962 يستند إلى قصة حياة توماس إدوارد لورنس وكتابه «أعمدة الحكمة السبعة» الصادر عام 1926. الفلم من إخراج ديفيد لين وإنتاج سام شبيغل من خلال شركته البريطانية هورايزون بيكتشرز وتوزيع كولومبيا بيكتشرز.",
 "about_lang": "ar",
@@ -2404,13 +2386,13 @@
 "title": "Das Boot",
 "year": "1981",
 "rating": 8.3,
-"votes": 292352,
+"votes": 292514,
 "minutes": 149,
 "genres": [
 "Drama",
 "War"
 ],
-"rank": 138,
+"rank": 137,
 "title_ar": "القارب",
 "about": "القارب هو فيلم حربي دراما ومغامرات وتشويق من إخراج وسيناريو ولفغانغ بيترسن، وبطولة يورغن بروخنو، هربرت غرونيمير، وكلوس ڤينيمان. قصة الفيلم مبنية على رواية بذات الاسم للوثر غونتر باخهايم في 1973. كانت ميزانية الفيلم تقارب 32 مليون مارك ألماني، وبذلك فهو من أعلى الأفلام ميزانية في تاريخ السينما الألمانية.",
 "about_lang": "ar",
@@ -2421,14 +2403,14 @@
 "title": "Singin' in the Rain",
 "year": "1952",
 "rating": 8.3,
-"votes": 288219,
+"votes": 288442,
 "minutes": 103,
 "genres": [
 "Comedy",
 "Musical",
 "Romance"
 ],
-"rank": 139,
+"rank": 138,
 "title_ar": "لنغني تحت المطر",
 "about": "لنغني تحت المطر هو فيلم كوميدي رومانسي موسيقي أمريكي صدر سنة 1952.",
 "about_lang": "ar",
@@ -2439,12 +2421,12 @@
 "title": "A Separation",
 "year": "2011",
 "rating": 8.3,
-"votes": 282392,
+"votes": 282565,
 "minutes": 123,
 "genres": [
 "Drama"
 ],
-"rank": 140,
+"rank": 139,
 "title_ar": "انفصال نادر وسمين",
 "about": "انفصال نادر وسمين والمعروف باختصار انفصال، هو فيلم سينمائي إيراني 2011 من تأليف وإخراج أصغر فرهادي وبطولة ليلى حاتمي وبيمان المعادي وشهاب حسيني وساره بيات وسارينا فرهادي.",
 "about_lang": "ar",
@@ -2455,14 +2437,14 @@
 "title": "Incendies",
 "year": "2010",
 "rating": 8.3,
-"votes": 265598,
+"votes": 266288,
 "minutes": 131,
 "genres": [
 "Drama",
 "Mystery",
 "War"
 ],
-"rank": 141,
+"rank": 140,
 "title_ar": "حرائق",
 "about": "حرائق هو فيلم دراما كندي من إخراج دينيس فيلنوف سنة 2010، وبطولة كل من لبنى أزابال وميليسا ديسمورمو-بولين وريمي جيرارد.الفيلم مستوحى من مسرحية الحرائق لوجدي معوض. فاز الفيلم بأكثر من 30 جائزة من مهرجانات مختلفة، وصنفته صحيفة النيويورك كواحد من أفضل 10 أفلام في سنة إنتاجه.",
 "about_lang": "ar",
@@ -2473,14 +2455,14 @@
 "title": "Dangal",
 "year": "2016",
 "rating": 8.3,
-"votes": 251612,
+"votes": 251896,
 "minutes": 161,
 "genres": [
 "Action",
 "Biography",
 "Drama"
 ],
-"rank": 142,
+"rank": 141,
 "title_ar": "دانجال",
 "about": "دانجال هو فيلم هندي من إنتاج أفلام والت ديزني وعامر خان للإنتاج، دانجال فيلم سيرة ذاتية درامي ورياضي من بطولة النجم عامر خان وإخراج نتيش تيواري، صدر يوم 23 ديسمبر عام 2016م. وهو الفيلم الأكثر تحقيقًا للإيرادات في تاريخ بوليوود، حيث بلغت إيراداته 330 مليون دولار.",
 "about_lang": "ar",
@@ -2491,13 +2473,13 @@
 "title": "Like Stars on Earth",
 "year": "2007",
 "rating": 8.3,
-"votes": 238774,
+"votes": 239011,
 "minutes": 162,
 "genres": [
 "Drama",
 "Family"
 ],
-"rank": 143,
+"rank": 142,
 "title_ar": "نجوم على الأرض",
 "about": "نجوم على الأرض هو فيلم دراما، عائلي، موسيقي، تم إنتاجه في الهند وصدر في سنة 2007. الفيلم من إخراج عامر خان من بطولة دارشيل سفاري وعامر خان.",
 "about_lang": "ar",
@@ -2508,14 +2490,14 @@
 "title": "The Apartment",
 "year": "1960",
 "rating": 8.3,
-"votes": 225519,
+"votes": 225886,
 "minutes": 125,
 "genres": [
 "Comedy",
 "Drama",
 "Romance"
 ],
-"rank": 144,
+"rank": 143,
 "title_ar": "الشقة",
 "about": "الشقة هو فيلم كوميدي تم إنتاجه في الولايات المتحدة وصدر في سنة 1960. الفيلم من إخراج بيلي وايلدر.",
 "about_lang": "ar",
@@ -2526,14 +2508,14 @@
 "title": "M",
 "year": "1931",
 "rating": 8.3,
-"votes": 185734,
+"votes": 185854,
 "minutes": 99,
 "genres": [
 "Crime",
 "Mystery",
 "Thriller"
 ],
-"rank": 145,
+"rank": 144,
 "title_ar": "إم",
 "about": "إم هو فيلم دراما وإثارة ألماني أنتج سنة 1931 بإخراج فريتز لانغ وبطولة بيتر لور، كتبه لانج وزوجته ثيا فون هاربو وهو أول فيلم بالصوت والصورة للانغ. اعتبر الفيلم بعد ذلك عملا كلاسيكيا، وحتى لانغ نفسه يعتبره أفضل أفلامه.",
 "about_lang": "ar",
@@ -2544,14 +2526,14 @@
 "title": "Double Indemnity",
 "year": "1944",
 "rating": 8.3,
-"votes": 184718,
+"votes": 184828,
 "minutes": 107,
 "genres": [
 "Crime",
 "Drama",
 "Film-Noir"
 ],
-"rank": 146,
+"rank": 145,
 "title_ar": "تعويض مزدوج",
 "about": "تعويض مزدوج هو فيلم جريمة تم إنتاجه في الولايات المتحدة وصدر في سنة 1944. الفيلم من إخراج بيلي وايلدر.",
 "about_lang": "ar",
@@ -2562,14 +2544,14 @@
 "title": "Hamilton",
 "year": "2020",
 "rating": 8.3,
-"votes": 144988,
+"votes": 145171,
 "minutes": 160,
 "genres": [
 "Biography",
 "Drama",
 "History"
 ],
-"rank": 147,
+"rank": 146,
 "title_ar": null,
 "about": "Hamilton is a 2020 American musical historical drama film consisting of a live stage recording of the Broadway musical, which was inspired by the 2004 biography Alexander Hamilton by Ron Chernow.",
 "about_lang": "en",
@@ -2580,14 +2562,14 @@
 "title": "Dil Bechara",
 "year": "2020",
 "rating": 8.3,
-"votes": 139585,
+"votes": 139703,
 "minutes": 101,
 "genres": [
 "Comedy",
 "Drama",
 "Romance"
 ],
-"rank": 148,
+"rank": 147,
 "title_ar": null,
 "about": "Dil Bechara is a 2020 Indian Hindi-language coming-of-age tragedy romance film directed by Mukesh Chhabra in his directorial debut, and produced by Fox Star Studios, with a script written by Shashank Khaitan and Suprotim Sengputa.",
 "about_lang": "en",
@@ -2598,14 +2580,14 @@
 "title": "Come and See",
 "year": "1985",
 "rating": 8.3,
-"votes": 129116,
+"votes": 129327,
 "minutes": 142,
 "genres": [
 "Drama",
 "Thriller",
 "War"
 ],
-"rank": 149,
+"rank": 148,
 "title_ar": "تعال وانظر",
 "about": "تعال وانظر فلم تاريخي ملحمي سوفيتي مناهض للحرب من إنتاج عام 1985. من إخراج إليم كليموف وبطولة أليكسي كرافتشينكو وأولغا ميرونوفا. سيناريو الفلم الذي كتبه كليموف وأليس أداموفيتش، مقتبس من رواية خاتين ومجموعة شهادات الناجين عام 1977 أنا من القرية النارية والتي كان آدموفيتش أحد مؤلفيها المشاركين.",
 "about_lang": "ar",
@@ -2616,12 +2598,12 @@
 "title": "Ikiru",
 "year": "1952",
 "rating": 8.3,
-"votes": 105180,
+"votes": 105278,
 "minutes": 143,
 "genres": [
 "Drama"
 ],
-"rank": 150,
+"rank": 149,
 "title_ar": "إيكيرو",
 "about": "إيكيرو هو فلم دراما ياباني صدر سنة 1952، من إخراج أكيرا كوروساوا الذي شارك في كتابة السيناريو إلى جانب شینوبو هاشیموتو، وهيديو أوغوني، ومن بطولة تاكاشي شيمورا. ويتناول الفلم معاناة بيروقراطي من طوكيو مصاب بمرض عُضَال وسَعْيَه في رحلته الأخيرة للبحث عن معنى لحياته.",
 "about_lang": "ar",
@@ -2632,14 +2614,14 @@
 "title": "Judgment at Nuremberg",
 "year": "1961",
 "rating": 8.3,
-"votes": 99399,
+"votes": 99483,
 "minutes": 179,
 "genres": [
 "Drama",
 "History",
 "War"
 ],
-"rank": 151,
+"rank": 150,
 "title_ar": "حكم في نورمبرغ",
 "about": "حكم في نورمبرغ هو فيلم دراما تم إنتاجه في الولايات المتحدة وصدر في سنة 1961.",
 "about_lang": "ar",
@@ -2650,14 +2632,14 @@
 "title": "Demon Slayer: Kimetsu No Yaiba Infinity Castle",
 "year": "2025",
 "rating": 8.3,
-"votes": 92951,
+"votes": 93608,
 "minutes": 155,
 "genres": [
 "Action",
 "Adventure",
 "Animation"
 ],
-"rank": 152,
+"rank": 151,
 "title_ar": "فلم قاتل الشياطين: قلعة اللانهاية",
 "about": "فلم قاتل الشياطين: قلعة اللانهاية، هو ثلاثية أفلام أنمي يابانية من نوع الفانتازيا المظلمة والأكشن، مبنية على أرك \"قلعة اللانهاية\" من سلسلة مانغا \"قاتل الشياطين\" للكاتبة كويوهارو غوتوغي.",
 "about_lang": "ar",
@@ -2668,14 +2650,14 @@
 "title": "Vikram",
 "year": "2022",
 "rating": 8.3,
-"votes": 92547,
+"votes": 92642,
 "minutes": 175,
 "genres": [
 "Action",
 "Crime",
 "Mystery"
 ],
-"rank": 153,
+"rank": 152,
 "title_ar": "فيكرام",
 "about": "فيكرام هو فيلم أكشن إثارة هندي باللغة التاميلية من تأليف وإخراج لوكيش جاناجراج وبطولة كمال حسن، فيجاي سيثيباثي وفاهداه فاسيل، صدر الفيلم في 3 يونيو 2022.",
 "about_lang": "ar",
@@ -2686,14 +2668,14 @@
 "title": "Maharaja",
 "year": "2024",
 "rating": 8.3,
-"votes": 88441,
+"votes": 88693,
 "minutes": 141,
 "genres": [
 "Action",
 "Crime",
 "Drama"
 ],
-"rank": 154,
+"rank": 153,
 "title_ar": "مهراجا",
 "about": "مهراجا أو الملك العظيم هو فيلم إثارة وأكشن هندي ناطق باللغة التاميلية عُرض عام 2024، من إخراج نيثلان ساميناثان. أنتج بالتعاون بين The Route و Think Studios وPassion Studios. الفيلم من بطولة فيجاي سيثوباثي وأنوراغ كاشياب ومامتا موهانداس.",
 "about_lang": "ar",
@@ -2704,15 +2686,33 @@
 "title": "I Swear",
 "year": "2025",
 "rating": 8.3,
-"votes": 79232,
+"votes": 80277,
 "minutes": 120,
 "genres": [
 "Biography",
 "Drama"
 ],
-"rank": 155,
+"rank": 154,
 "title_ar": "أقسم",
 "about": "أُقسِم هو فلم سيرة ذاتية دراما بريطاني صدر عام 2025، أخرجه وكتب سيناريوه وأنتجه كيرك جونز. يستند الفلم إلى القصة الحقيقية لـجون ديفيدسون، وهو رجل إسكتلندي يعاني متلازمة توريت الشديدة، ويتتبع حياته أساسًا في الفترة التي تلت الفلم الوثائقي التلفزيوني جون ليس مجنونا، في وقت كانت فيه حالته بالكاد معروفة.",
+"about_lang": "ar",
+"poster": null
+},
+{
+"imdb": "tt30472557",
+"title": "Chainsaw Man - The Movie: Reze Arc",
+"year": "2025",
+"rating": 8.3,
+"votes": 76221,
+"minutes": 100,
+"genres": [
+"Action",
+"Adventure",
+"Animation"
+],
+"rank": 155,
+"title_ar": "رجل المنشار: آرك ريزي",
+"about": "رجل المنشار: آرك ريزي فلم أنمي ياباني من اخراج تاتسويا يوشيهارا، مقتبس من مانغا رجل المنشار وأحداثه مكملة للموسم الأول من مسلسل الأنمي الصادر عام 2022. أنتج الفلم ستديو مابا. وعرض في 19 سبتمبر 2025.",
 "about_lang": "ar",
 "poster": null
 },
@@ -2721,7 +2721,7 @@
 "title": "Chhichhore",
 "year": "2019",
 "rating": 8.3,
-"votes": 75608,
+"votes": 75725,
 "minutes": 143,
 "genres": [
 "Comedy",
@@ -2735,35 +2735,17 @@
 "poster": null
 },
 {
-"imdb": "tt30472557",
-"title": "Chainsaw Man - The Movie: Reze Arc",
-"year": "2025",
-"rating": 8.3,
-"votes": 75577,
-"minutes": 100,
-"genres": [
-"Action",
-"Adventure",
-"Animation"
-],
-"rank": 157,
-"title_ar": "رجل المنشار: آرك ريزي",
-"about": "رجل المنشار: آرك ريزي فلم أنمي ياباني من اخراج تاتسويا يوشيهارا، مقتبس من مانغا رجل المنشار وأحداثه مكملة للموسم الأول من مسلسل الأنمي الصادر عام 2022. أنتج الفلم ستديو مابا. وعرض في 19 سبتمبر 2025.",
-"about_lang": "ar",
-"poster": null
-},
-{
 "imdb": "tt21626284",
 "title": "Lost Ladies",
 "year": "2023",
 "rating": 8.3,
-"votes": 63292,
+"votes": 63399,
 "minutes": 122,
 "genres": [
 "Comedy",
 "Drama"
 ],
-"rank": 158,
+"rank": 157,
 "title_ar": null,
 "about": "Laapataa Ladies, released internationally as Lost Ladies, is a 2023 Indian Hindi-language comedy-drama film directed by Kiran Rao, and produced by Rao, Aamir Khan, and Jyoti Deshpande.",
 "about_lang": "en",
@@ -2774,14 +2756,14 @@
 "title": "Ratsasan",
 "year": "2018",
 "rating": 8.3,
-"votes": 62120,
+"votes": 62306,
 "minutes": 146,
 "genres": [
 "Crime",
 "Drama",
 "Mystery"
 ],
-"rank": 159,
+"rank": 158,
 "title_ar": null,
 "about": "Ratsasan is a 2018 Indian Tamil-language psychological slasher film written and directed by Ram Kumar. The film stars Vishnu Vishal, Amala Paul, and Saravanan, while  Kaali Venkat, Munishkanth, Vinodhini Vaidyanathan, and Abhirami play supporting roles.",
 "about_lang": "en",
@@ -2792,17 +2774,35 @@
 "title": "Sardar Udham",
 "year": "2021",
 "rating": 8.3,
-"votes": 51777,
+"votes": 51829,
 "minutes": 164,
 "genres": [
 "Crime",
 "Drama",
 "History"
 ],
-"rank": 160,
+"rank": 159,
 "title_ar": null,
 "about": "Sardar Udham is a 2021 Indian Hindi-language epic biographical historical drama film directed by Shoojit Sircar, and produced by Rising Sun Films in collaboration with Kino Works.",
 "about_lang": "en",
+"poster": null
+},
+{
+"imdb": "tt2056785",
+"title": "Wildwood",
+"year": "2026",
+"rating": 8.3,
+"votes": 51729,
+"minutes": 130,
+"genres": [
+"Adventure",
+"Animation",
+"Fantasy"
+],
+"rank": 160,
+"title_ar": "وايلدوود",
+"about": "وايلدوود فلم رسوم متحركة فنتازي أمريكي صدر عام 2026. أخرجه وأنتجه ترافيس نايت، وكتب كريس باتلر سيناريوه عن رواية وايلدوود لكولن ميلوي وكارسون إليس.",
+"about_lang": "ar",
 "poster": null
 },
 {
@@ -2810,7 +2810,7 @@
 "title": "The Chaos Class Failed the Class",
 "year": "1975",
 "rating": 8.3,
-"votes": 31925,
+"votes": 31949,
 "minutes": 95,
 "genres": [
 "Comedy"
@@ -2826,7 +2826,7 @@
 "title": "Man with a Movie Camera",
 "year": "1929",
 "rating": 8.3,
-"votes": 31064,
+"votes": 31085,
 "minutes": 68,
 "genres": [
 "Documentary"
@@ -2842,7 +2842,7 @@
 "title": "Hoop Dreams",
 "year": "1994",
 "rating": 8.3,
-"votes": 30056,
+"votes": 30076,
 "minutes": 170,
 "genres": [
 "Documentary",
@@ -2860,7 +2860,7 @@
 "title": "Premam",
 "year": "2015",
 "rating": 8.3,
-"votes": 29572,
+"votes": 29620,
 "minutes": 156,
 "genres": [
 "Comedy",
@@ -2878,7 +2878,7 @@
 "title": "Bangalore Days",
 "year": "2014",
 "rating": 8.3,
-"votes": 29260,
+"votes": 29301,
 "minutes": 171,
 "genres": [
 "Comedy",
@@ -2896,7 +2896,7 @@
 "title": "Won't You Be My Neighbor?",
 "year": "2018",
 "rating": 8.3,
-"votes": 28455,
+"votes": 28467,
 "minutes": 95,
 "genres": [
 "Biography",
@@ -2914,7 +2914,7 @@
 "title": "Hi Nanna",
 "year": "2023",
 "rating": 8.3,
-"votes": 28164,
+"votes": 28212,
 "minutes": 155,
 "genres": [
 "Drama",
@@ -2932,7 +2932,7 @@
 "title": "The Wolf of Wall Street",
 "year": "2013",
 "rating": 8.2,
-"votes": 1845662,
+"votes": 1847568,
 "minutes": 180,
 "genres": [
 "Biography",
@@ -2950,7 +2950,7 @@
 "title": "Batman Begins",
 "year": "2005",
 "rating": 8.2,
-"votes": 1760599,
+"votes": 1762500,
 "minutes": 140,
 "genres": [
 "Action",
@@ -2968,7 +2968,7 @@
 "title": "Shutter Island",
 "year": "2010",
 "rating": 8.2,
-"votes": 1705612,
+"votes": 1707649,
 "minutes": 138,
 "genres": [
 "Mystery",
@@ -2985,7 +2985,7 @@
 "title": "The Truman Show",
 "year": "1998",
 "rating": 8.2,
-"votes": 1425436,
+"votes": 1427103,
 "minutes": 103,
 "genres": [
 "Comedy",
@@ -3002,7 +3002,7 @@
 "title": "Kill Bill: Vol. 1",
 "year": "2003",
 "rating": 8.2,
-"votes": 1336504,
+"votes": 1337497,
 "minutes": 111,
 "genres": [
 "Action",
@@ -3020,7 +3020,7 @@
 "title": "Finding Nemo",
 "year": "2003",
 "rating": 8.2,
-"votes": 1235098,
+"votes": 1236046,
 "minutes": 100,
 "genres": [
 "Adventure",
@@ -3038,7 +3038,7 @@
 "title": "No Country for Old Men",
 "year": "2007",
 "rating": 8.2,
-"votes": 1227590,
+"votes": 1228888,
 "minutes": 122,
 "genres": [
 "Crime",
@@ -3056,7 +3056,7 @@
 "title": "Jurassic Park",
 "year": "1993",
 "rating": 8.2,
-"votes": 1210244,
+"votes": 1211234,
 "minutes": 127,
 "genres": [
 "Adventure",
@@ -3073,7 +3073,7 @@
 "title": "Reservoir Dogs",
 "year": "1992",
 "rating": 8.2,
-"votes": 1190757,
+"votes": 1191662,
 "minutes": 99,
 "genres": [
 "Crime",
@@ -3091,7 +3091,7 @@
 "title": "The Sixth Sense",
 "year": "1999",
 "rating": 8.2,
-"votes": 1183715,
+"votes": 1185119,
 "minutes": 107,
 "genres": [
 "Drama",
@@ -3109,7 +3109,7 @@
 "title": "Oppenheimer",
 "year": "2023",
 "rating": 8.2,
-"votes": 1120108,
+"votes": 1122324,
 "minutes": 180,
 "genres": [
 "Biography",
@@ -3127,7 +3127,7 @@
 "title": "A Beautiful Mind",
 "year": "2001",
 "rating": 8.2,
-"votes": 1071282,
+"votes": 1071919,
 "minutes": 135,
 "genres": [
 "Biography",
@@ -3141,36 +3141,36 @@
 "poster": null
 },
 {
-"imdb": "tt0075314",
-"title": "Taxi Driver",
-"year": "1976",
-"rating": 8.2,
-"votes": 1052274,
-"minutes": 114,
-"genres": [
-"Crime",
-"Drama"
-],
-"rank": 180,
-"title_ar": "سائق التاكسي",
-"about": "سائق التاكسي هو فيلم دراما نفسية أمريكي من نوع النيو نوار، صدر عام 1976، وأخرجه مارتن سكورسيزي وكتب سيناريوه بول شريدر.",
-"about_lang": "ar",
-"poster": null
-},
-{
 "imdb": "tt0095016",
 "title": "Die Hard",
 "year": "1988",
 "rating": 8.2,
-"votes": 1050270,
+"votes": 1054055,
 "minutes": 132,
 "genres": [
 "Action",
 "Thriller"
 ],
-"rank": 181,
+"rank": 180,
 "title_ar": "موت قاسي",
 "about": "موت قاسي هو فيلم حركة تم إنتاجه في الولايات المتحدة وصدر في سنة 1988. الفيلم من إخراج جون مكتيرنان من بطولة بروس ويليس وآلان ريكمان والكسندر جودنوف.",
+"about_lang": "ar",
+"poster": null
+},
+{
+"imdb": "tt0075314",
+"title": "Taxi Driver",
+"year": "1976",
+"rating": 8.2,
+"votes": 1053060,
+"minutes": 114,
+"genres": [
+"Crime",
+"Drama"
+],
+"rank": 181,
+"title_ar": "سائق التاكسي",
+"about": "سائق التاكسي هو فيلم دراما نفسية أمريكي من نوع النيو نوار، صدر عام 1976، وأخرجه مارتن سكورسيزي وكتب سيناريوه بول شريدر.",
 "about_lang": "ar",
 "poster": null
 },
@@ -3179,7 +3179,7 @@
 "title": "Snatch",
 "year": "2000",
 "rating": 8.2,
-"votes": 993181,
+"votes": 993828,
 "minutes": 102,
 "genres": [
 "Comedy",
@@ -3196,7 +3196,7 @@
 "title": "Prisoners",
 "year": "2013",
 "rating": 8.2,
-"votes": 975406,
+"votes": 977130,
 "minutes": 153,
 "genres": [
 "Crime",
@@ -3214,7 +3214,7 @@
 "title": "A Clockwork Orange",
 "year": "1971",
 "rating": 8.2,
-"votes": 952226,
+"votes": 952827,
 "minutes": 136,
 "genres": [
 "Crime",
@@ -3231,7 +3231,7 @@
 "title": "Top Gun: Maverick",
 "year": "2022",
 "rating": 8.2,
-"votes": 917598,
+"votes": 918950,
 "minutes": 130,
 "genres": [
 "Action",
@@ -3248,7 +3248,7 @@
 "title": "Indiana Jones and the Last Crusade",
 "year": "1989",
 "rating": 8.2,
-"votes": 877348,
+"votes": 877932,
 "minutes": 127,
 "genres": [
 "Adventure"
@@ -3264,7 +3264,7 @@
 "title": "Full Metal Jacket",
 "year": "1987",
 "rating": 8.2,
-"votes": 867027,
+"votes": 867701,
 "minutes": 116,
 "genres": [
 "Drama",
@@ -3281,7 +3281,7 @@
 "title": "Amélie",
 "year": "2001",
 "rating": 8.2,
-"votes": 852106,
+"votes": 852552,
 "minutes": 122,
 "genres": [
 "Comedy",
@@ -3298,7 +3298,7 @@
 "title": "1917",
 "year": "2019",
 "rating": 8.2,
-"votes": 795822,
+"votes": 796723,
 "minutes": 119,
 "genres": [
 "Drama",
@@ -3315,7 +3315,7 @@
 "title": "Pan's Labyrinth",
 "year": "2006",
 "rating": 8.2,
-"votes": 759052,
+"votes": 759446,
 "minutes": 118,
 "genres": [
 "Drama",
@@ -3333,7 +3333,7 @@
 "title": "There Will Be Blood",
 "year": "2007",
 "rating": 8.2,
-"votes": 726537,
+"votes": 727140,
 "minutes": 158,
 "genres": [
 "Drama"
@@ -3349,7 +3349,7 @@
 "title": "Green Book",
 "year": "2018",
 "rating": 8.2,
-"votes": 716109,
+"votes": 717216,
 "minutes": 130,
 "genres": [
 "Biography",
@@ -3367,7 +3367,7 @@
 "title": "L.A. Confidential",
 "year": "1997",
 "rating": 8.2,
-"votes": 668533,
+"votes": 668952,
 "minutes": 138,
 "genres": [
 "Crime",
@@ -3381,37 +3381,37 @@
 "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/L.A._Confidential_Logo.png/330px-L.A._Confidential_Logo.png?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
 },
 {
-"imdb": "tt0112641",
-"title": "Casino",
-"year": "1995",
-"rating": 8.2,
-"votes": 633934,
-"minutes": 178,
-"genres": [
-"Crime",
-"Drama"
-],
-"rank": 194,
-"title_ar": "كازينو",
-"about": "كازينو هو فيلم أمريكي أنتج عام 1995 من إخراج مارتن سكورسيزي عن كتاب بنفس الاسم ل نيكولاس بيليجي ولاري شاندلنج.",
-"about_lang": "ar",
-"poster": null
-},
-{
 "imdb": "tt12042730",
 "title": "Project Hail Mary",
 "year": "2026",
 "rating": 8.2,
-"votes": 631480,
+"votes": 640090,
 "minutes": 156,
 "genres": [
 "Adventure",
 "Comedy",
 "Sci-Fi"
 ],
-"rank": 195,
+"rank": 194,
 "title_ar": "مشروع هيل ماري",
 "about": "مشروع هيل ماري هو فلم خيال علمي أمريكي صدر عام 2026، أخرجه وأنتجه فيل لورد وكريستوفر ميلر وكتبه درو غودارد، ويستند إلى الرواية التي تحمل الاسم نفسه الصادرة عام 2021 للكاتب آندي وير. يقوم ببطولته رايان غوسلينغ — الذي شارك أيضًا في إنتاجه — إلى جانب ساندرا هولر وجيمس أورتيز وليونيل بويس في الأدوار المساعدة.",
+"about_lang": "ar",
+"poster": null
+},
+{
+"imdb": "tt0112641",
+"title": "Casino",
+"year": "1995",
+"rating": 8.2,
+"votes": 634486,
+"minutes": 179,
+"genres": [
+"Crime",
+"Drama"
+],
+"rank": 195,
+"title_ar": "كازينو",
+"about": "كازينو هو فيلم أمريكي أنتج عام 1995 من إخراج مارتن سكورسيزي عن كتاب بنفس الاسم ل نيكولاس بيليجي ولاري شاندلنج.",
 "about_lang": "ar",
 "poster": null
 },
@@ -3420,7 +3420,7 @@
 "title": "The Thing",
 "year": "1982",
 "rating": 8.2,
-"votes": 545357,
+"votes": 545904,
 "minutes": 109,
 "genres": [
 "Horror",
@@ -3438,7 +3438,7 @@
 "title": "Howl's Moving Castle",
 "year": "2004",
 "rating": 8.2,
-"votes": 528027,
+"votes": 528572,
 "minutes": 119,
 "genres": [
 "Adventure",
@@ -3456,7 +3456,7 @@
 "title": "Citizen Kane",
 "year": "1941",
 "rating": 8.2,
-"votes": 499748,
+"votes": 500001,
 "minutes": 119,
 "genres": [
 "Drama",
@@ -3473,7 +3473,7 @@
 "title": "Unforgiven",
 "year": "1992",
 "rating": 8.2,
-"votes": 476369,
+"votes": 478048,
 "minutes": 130,
 "genres": [
 "Drama",
@@ -3490,7 +3490,7 @@
 "title": "Vertigo",
 "year": "1958",
 "rating": 8.2,
-"votes": 466282,
+"votes": 466579,
 "minutes": 128,
 "genres": [
 "Mystery",
@@ -3508,7 +3508,7 @@
 "title": "Downfall",
 "year": "2004",
 "rating": 8.2,
-"votes": 406744,
+"votes": 406965,
 "minutes": 156,
 "genres": [
 "Biography",
@@ -3526,7 +3526,7 @@
 "title": "North by Northwest",
 "year": "1959",
 "rating": 8.2,
-"votes": 374240,
+"votes": 374432,
 "minutes": 136,
 "genres": [
 "Action",
@@ -3544,7 +3544,7 @@
 "title": "Gone with the Wind",
 "year": "1939",
 "rating": 8.2,
-"votes": 361296,
+"votes": 361545,
 "minutes": 238,
 "genres": [
 "Drama",
@@ -3562,7 +3562,7 @@
 "title": "To Kill a Mockingbird",
 "year": "1962",
 "rating": 8.2,
-"votes": 355218,
+"votes": 355394,
 "minutes": 129,
 "genres": [
 "Crime",
@@ -3579,7 +3579,7 @@
 "title": "Some Like It Hot",
 "year": "1959",
 "rating": 8.2,
-"votes": 309815,
+"votes": 310097,
 "minutes": 121,
 "genres": [
 "Comedy",
@@ -3597,7 +3597,7 @@
 "title": "The Sting",
 "year": "1973",
 "rating": 8.2,
-"votes": 309037,
+"votes": 309246,
 "minutes": 129,
 "genres": [
 "Comedy",
@@ -3615,7 +3615,7 @@
 "title": "For a Few Dollars More",
 "year": "1965",
 "rating": 8.2,
-"votes": 306418,
+"votes": 307061,
 "minutes": 132,
 "genres": [
 "Drama",
@@ -3632,7 +3632,7 @@
 "title": "The Elephant Man",
 "year": "1980",
 "rating": 8.2,
-"votes": 287370,
+"votes": 287575,
 "minutes": 124,
 "genres": [
 "Biography",
@@ -3649,7 +3649,7 @@
 "title": "The Great Escape",
 "year": "1963",
 "rating": 8.2,
-"votes": 282274,
+"votes": 282461,
 "minutes": 172,
 "genres": [
 "Adventure",
@@ -3667,7 +3667,7 @@
 "title": "The Father",
 "year": "2020",
 "rating": 8.2,
-"votes": 253590,
+"votes": 253937,
 "minutes": 97,
 "genres": [
 "Drama",
@@ -3684,7 +3684,7 @@
 "title": "Klaus",
 "year": "2019",
 "rating": 8.2,
-"votes": 248979,
+"votes": 252091,
 "minutes": 96,
 "genres": [
 "Adventure",
@@ -3702,7 +3702,7 @@
 "title": "The Secret in Their Eyes",
 "year": "2009",
 "rating": 8.2,
-"votes": 247868,
+"votes": 248091,
 "minutes": 129,
 "genres": [
 "Drama",
@@ -3720,7 +3720,7 @@
 "title": "Metropolis",
 "year": "1927",
 "rating": 8.2,
-"votes": 204678,
+"votes": 204810,
 "minutes": 150,
 "genres": [
 "Drama",
@@ -3737,7 +3737,7 @@
 "title": "Bicycle Thieves",
 "year": "1948",
 "rating": 8.2,
-"votes": 194797,
+"votes": 194902,
 "minutes": 89,
 "genres": [
 "Drama"
@@ -3753,7 +3753,7 @@
 "title": "K.G.F: Chapter 2",
 "year": "2022",
 "rating": 8.2,
-"votes": 174790,
+"votes": 174943,
 "minutes": 166,
 "genres": [
 "Action",
@@ -3771,7 +3771,7 @@
 "title": "Ran",
 "year": "1985",
 "rating": 8.2,
-"votes": 156710,
+"votes": 156862,
 "minutes": 160,
 "genres": [
 "Action",
@@ -3789,7 +3789,7 @@
 "title": "Dhurandhar",
 "year": "2025",
 "rating": 8.2,
-"votes": 155237,
+"votes": 155760,
 "minutes": 214,
 "genres": [
 "Action",
@@ -3807,7 +3807,7 @@
 "title": "A Silent Voice: The Movie",
 "year": "2016",
 "rating": 8.2,
-"votes": 155048,
+"votes": 155484,
 "minutes": 130,
 "genres": [
 "Animation",
@@ -3824,7 +3824,7 @@
 "title": "All About Eve",
 "year": "1950",
 "rating": 8.2,
-"votes": 151597,
+"votes": 151679,
 "minutes": 138,
 "genres": [
 "Drama"
@@ -3840,7 +3840,7 @@
 "title": "The Kid",
 "year": "1921",
 "rating": 8.2,
-"votes": 148250,
+"votes": 148336,
 "minutes": 68,
 "genres": [
 "Comedy",
@@ -3858,7 +3858,7 @@
 "title": "Yojimbo",
 "year": "1961",
 "rating": 8.2,
-"votes": 145872,
+"votes": 145971,
 "minutes": 110,
 "genres": [
 "Action",
@@ -3876,7 +3876,7 @@
 "title": "The Treasure of the Sierra Madre",
 "year": "1948",
 "rating": 8.2,
-"votes": 143734,
+"votes": 143808,
 "minutes": 126,
 "genres": [
 "Adventure",
@@ -3894,7 +3894,7 @@
 "title": "Baahubali 2: The Conclusion",
 "year": "2017",
 "rating": 8.2,
-"votes": 138668,
+"votes": 138840,
 "minutes": 167,
 "genres": [
 "Action",
@@ -3911,7 +3911,7 @@
 "title": "Shershaah",
 "year": "2021",
 "rating": 8.2,
-"votes": 138250,
+"votes": 138323,
 "minutes": 135,
 "genres": [
 "Action",
@@ -3929,7 +3929,7 @@
 "title": "Andhadhun",
 "year": "2018",
 "rating": 8.2,
-"votes": 119706,
+"votes": 119823,
 "minutes": 139,
 "genres": [
 "Comedy",
@@ -3947,7 +3947,7 @@
 "title": "Gangs of Wasseypur",
 "year": "2012",
 "rating": 8.2,
-"votes": 116882,
+"votes": 116986,
 "minutes": 321,
 "genres": [
 "Action",
@@ -3965,7 +3965,7 @@
 "title": "Drishyam",
 "year": "2015",
 "rating": 8.2,
-"votes": 113707,
+"votes": 113907,
 "minutes": 163,
 "genres": [
 "Crime",
@@ -3983,7 +3983,7 @@
 "title": "Swades",
 "year": "2004",
 "rating": 8.2,
-"votes": 108115,
+"votes": 108218,
 "minutes": 189,
 "genres": [
 "Drama",
@@ -4000,7 +4000,7 @@
 "title": "Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train",
 "year": "2020",
 "rating": 8.2,
-"votes": 104902,
+"votes": 105063,
 "minutes": 117,
 "genres": [
 "Action",
@@ -4018,7 +4018,7 @@
 "title": "My Father and My Son",
 "year": "2005",
 "rating": 8.2,
-"votes": 103270,
+"votes": 103362,
 "minutes": 112,
 "genres": [
 "Drama"
@@ -4034,7 +4034,7 @@
 "title": "Munna Bhai M.B.B.S.",
 "year": "2003",
 "rating": 8.2,
-"votes": 100573,
+"votes": 100660,
 "minutes": 156,
 "genres": [
 "Comedy",
@@ -4051,7 +4051,7 @@
 "title": "Zindagi Na Milegi Dobara",
 "year": "2011",
 "rating": 8.2,
-"votes": 98701,
+"votes": 98797,
 "minutes": 155,
 "genres": [
 "Adventure",
@@ -4069,7 +4069,7 @@
 "title": "Children of Heaven",
 "year": "1997",
 "rating": 8.2,
-"votes": 92266,
+"votes": 92348,
 "minutes": 89,
 "genres": [
 "Drama",
@@ -4087,7 +4087,7 @@
 "title": "Uri: The Surgical Strike",
 "year": "2019",
 "rating": 8.2,
-"votes": 86436,
+"votes": 86553,
 "minutes": 138,
 "genres": [
 "Action",
@@ -4105,7 +4105,7 @@
 "title": "Inside Job",
 "year": "2010",
 "rating": 8.2,
-"votes": 83276,
+"votes": 83300,
 "minutes": 109,
 "genres": [
 "Crime",
@@ -4122,7 +4122,7 @@
 "title": "Hera Pheri",
 "year": "2000",
 "rating": 8.2,
-"votes": 82835,
+"votes": 82927,
 "minutes": 156,
 "genres": [
 "Action",
@@ -4140,7 +4140,7 @@
 "title": "Bhaag Milkha Bhaag",
 "year": "2013",
 "rating": 8.2,
-"votes": 80700,
+"votes": 80762,
 "minutes": 186,
 "genres": [
 "Biography",
@@ -4158,7 +4158,7 @@
 "title": "Tumbbad",
 "year": "2018",
 "rating": 8.2,
-"votes": 78872,
+"votes": 78964,
 "minutes": 108,
 "genres": [
 "Drama",
@@ -4172,47 +4172,47 @@
 "poster": null
 },
 {
-"imdb": "tt2125608",
-"title": "Searching for Sugar Man",
-"year": "2012",
-"rating": 8.2,
-"votes": 77337,
-"minutes": 86,
-"genres": [
-"Biography",
-"Documentary",
-"Music"
-],
-"rank": 239,
-"title_ar": "البحث عن رجل السكر",
-"about": "البحث عن رجل السكر هو فيلم وثائقي من إخراج المخرج مالك بن جلول",
-"about_lang": "ar",
-"poster": null
-},
-{
 "imdb": "tt39139925",
 "title": "Dhurandhar: The Revenge",
 "year": "2026",
 "rating": 8.2,
-"votes": 77197,
+"votes": 77880,
 "minutes": 235,
 "genres": [
 "Action",
 "Crime",
 "Thriller"
 ],
-"rank": 240,
+"rank": 239,
 "title_ar": "دهوراندار: الانتقام",
 "about": "دهوراندار: الانتقام هو فلم هندي من نوع الحركة والإثارة والتجسس، صدر سنة 2026، وهو الجزء الثاني من فلم دهوراندار. كتب الفلم وأخرجه أديتيا دهار، وشارك في إنتاجه جيوتي ديشباندي ولوكيش دهار، وقام ببطولته رانفير سينغ إلى جانب آر. مادهافان وأرجون رامبال وسانجاي دوت وسارة أرجون.",
 "about_lang": "ar",
 "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Dhurandhar_The_Revenge.png/330px-Dhurandhar_The_Revenge.png?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
 },
 {
+"imdb": "tt2125608",
+"title": "Searching for Sugar Man",
+"year": "2012",
+"rating": 8.2,
+"votes": 77367,
+"minutes": 86,
+"genres": [
+"Biography",
+"Documentary",
+"Music"
+],
+"rank": 240,
+"title_ar": "البحث عن رجل السكر",
+"about": "البحث عن رجل السكر هو فيلم وثائقي من إخراج المخرج مالك بن جلول",
+"about_lang": "ar",
+"poster": null
+},
+{
 "imdb": "tt10431500",
 "title": "Miracle in Cell No. 7",
 "year": "2019",
 "rating": 8.2,
-"votes": 65588,
+"votes": 65728,
 "minutes": 132,
 "genres": [
 "Drama",
@@ -4229,7 +4229,7 @@
 "title": "No Other Land",
 "year": "2024",
 "rating": 8.2,
-"votes": 57565,
+"votes": 57646,
 "minutes": 92,
 "genres": [
 "Documentary"
@@ -4245,7 +4245,7 @@
 "title": "Vikram Vedha",
 "year": "2017",
 "rating": 8.2,
-"votes": 56727,
+"votes": 56768,
 "minutes": 147,
 "genres": [
 "Action",
@@ -4263,7 +4263,7 @@
 "title": "Drishyam 2",
 "year": "2022",
 "rating": 8.2,
-"votes": 55547,
+"votes": 55691,
 "minutes": 140,
 "genres": [
 "Crime",
@@ -4281,7 +4281,7 @@
 "title": "Ayla: The Daughter of War",
 "year": "2017",
 "rating": 8.2,
-"votes": 49748,
+"votes": 49784,
 "minutes": 125,
 "genres": [
 "Biography",
@@ -4299,7 +4299,7 @@
 "title": "Koyaanisqatsi",
 "year": "1982",
 "rating": 8.2,
-"votes": 45529,
+"votes": 45553,
 "minutes": 86,
 "genres": [
 "Documentary",
@@ -4316,7 +4316,7 @@
 "title": "The Act of Killing",
 "year": "2012",
 "rating": 8.2,
-"votes": 45258,
+"votes": 45298,
 "minutes": 117,
 "genres": [
 "Biography",
@@ -4334,7 +4334,7 @@
 "title": "Pather Panchali",
 "year": "1955",
 "rating": 8.2,
-"votes": 42766,
+"votes": 42801,
 "minutes": 125,
 "genres": [
 "Drama"
@@ -4350,7 +4350,7 @@
 "title": "They Shall Not Grow Old",
 "year": "2018",
 "rating": 8.2,
-"votes": 41500,
+"votes": 41527,
 "minutes": 99,
 "genres": [
 "Documentary",
@@ -4368,7 +4368,7 @@
 "title": "Paan Singh Tomar",
 "year": "2012",
 "rating": 8.2,
-"votes": 40794,
+"votes": 40813,
 "minutes": 135,
 "genres": [
 "Action",
